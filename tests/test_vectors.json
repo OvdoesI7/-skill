@@ -1,0 +1,25 @@
+{
+  "source": {
+    "name": "lunar-python",
+    "version": "1.4.8",
+    "url": "https://github.com/6tail/lunar-python",
+    "notes": "The expected pillars were generated independently with EightChar sect=1. Cases avoid solar-term and Zi-hour boundaries. The dependency is validation-only and is not required at runtime."
+  },
+  "solar_terms": [
+    {"year": 1990, "name": "立夏", "datetime": "1990-05-06T02:35:26"},
+    {"year": 1990, "name": "芒种", "datetime": "1990-06-06T06:46:18"},
+    {"year": 2024, "name": "立春", "datetime": "2024-02-04T16:27:07"},
+    {"year": 2024, "name": "清明", "datetime": "2024-04-04T15:02:17"},
+    {"year": 2050, "name": "立夏", "datetime": "2050-05-05T15:02:06"},
+    {"year": 2100, "name": "大雪", "datetime": "2100-12-07T09:40:07"}
+  ],
+  "cases": [
+    {"id": "normal-1990", "datetime": "1990-05-15T14:30:00", "pillars": ["庚午", "辛巳", "庚辰", "癸未"]},
+    {"id": "zi-month-2000", "datetime": "2000-01-01T12:00:00", "pillars": ["己卯", "丙子", "戊午", "戊午"]},
+    {"id": "xu-month-2023", "datetime": "2023-10-19T21:00:00", "pillars": ["癸卯", "壬戌", "庚戌", "丁亥"]},
+    {"id": "chou-month-2025", "datetime": "2025-01-14T11:10:00", "pillars": ["甲辰", "丁丑", "癸未", "戊午"]},
+    {"id": "yin-month-2024", "datetime": "2024-02-12T17:51:00", "pillars": ["甲辰", "丙寅", "丙午", "丁酉"]},
+    {"id": "lichun-after-1984", "datetime": "1984-02-05T00:00:00", "pillars": ["甲子", "丙寅", "己巳", "甲子"]},
+    {"id": "chou-month-2022", "datetime": "2022-01-07T12:10:00", "pillars": ["辛丑", "辛丑", "庚申", "壬午"]}
+  ]
+}

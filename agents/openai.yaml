@@ -1,0 +1,4 @@
+interface:
+  display_name: "八字命理分析"
+  short_description: "使用子平格局、真宗子平与盲派读象进行四柱排盘和传统命理直断分析"
+  default_prompt: "Use $bazi to排出我的四柱并按子平或盲派方法进行直断分析。"

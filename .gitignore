@@ -1,0 +1,23 @@
+# Third-party books and full-text transcriptions kept for local research only
+qtgs/
+/*.txt
+/knowledge/*.txt
+
+# Case databases pending provenance and privacy review
+/database/cases*.json
+
+# Local review drafts and temporary files
+/_publish_drafts/
+/tmp_*
+
+# Python/runtime artifacts
+__pycache__/
+*.py[cod]
+*.sqlite3
+.pytest_cache/
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
