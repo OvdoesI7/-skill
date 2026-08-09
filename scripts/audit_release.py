@@ -12,7 +12,7 @@ REQUIRED = (
     "SKILL.md", "README.md", "LICENSE", ".gitignore", "agents/openai.yaml",
     "scripts/chart.py", "tests/test_chart.py", "tests/test_vectors.json",
 )
-PUBLIC_DIRS = ("agents", "scripts", "tests", "assets", "references")
+PUBLIC_DIRS = ("agents", "scripts", "tests", "assets", "references", "database")
 PUBLIC_SUFFIXES = {".md", ".yaml", ".yml", ".py", ".json", ".html"}
 SENSITIVE = {
     "Windows personal path": re.compile(r"[A-Za-z]:\\Users\\[^\\\s]+", re.I),
@@ -41,7 +41,7 @@ def audit() -> list[str]:
         errors.append("SKILL.md frontmatter is missing or has the wrong name")
 
     ignore = (ROOT / ".gitignore").read_text(encoding="utf-8")
-    for rule in ("qtgs/", "/knowledge/*.txt", "/database/cases*.json", "/_publish_drafts/"):
+    for rule in ("qtgs/", "/knowledge/*.txt", "/database/cases_user.json", "/reports/", "/_publish_drafts/"):
         if rule not in ignore:
             errors.append(f".gitignore lacks private-material rule: {rule}")
 
