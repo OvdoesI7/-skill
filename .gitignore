@@ -3,18 +3,25 @@ qtgs/
 /*.txt
 /knowledge/*.txt
 
-# Case databases pending provenance and privacy review
-/database/cases*.json
+# Local user-feedback case records (教材/古籍公开案例库 cases.json 等保留进库)
+/database/cases_user.json
 
 # Local review drafts and temporary files
 /_publish_drafts/
 /tmp_*
+
+# Generated report web pages (含真实出生资料, 绝不上传)
+/reports/
+
+# Case-intake questionnaires and client feedback records
+/intake/
 
 # Python/runtime artifacts
 __pycache__/
 *.py[cod]
 *.sqlite3
 .pytest_cache/
+*.js.tmp
 
 # Editors and operating systems
 .DS_Store

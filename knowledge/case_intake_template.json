@@ -1,0 +1,80 @@
+{
+  "name": "案例积累提问表模板",
+  "description": "定义完整版/精简版案例反馈提问表的结构、表头、逐节说明与反馈列；生成器据此从 analysis JSON + verification_hooks + life_stages 渲染可填写的独立 Markdown。按 id 引用验证钩子与人生阶段，validator 交叉校验引用存在。",
+  "schema_version": "1.0.0",
+  "columns": {
+    "feedback": {
+      "label": "反馈 / 实际情况",
+      "hint": "如实填写；未发生或不清楚写“不确定”"
+    },
+    "match": {
+      "label": "吻合?",
+      "options": ["是", "否", "不确定"]
+    }
+  },
+  "modes": {
+    "full": {
+      "label": "完整版",
+      "intro": "完整核对清单：A/B/C/D 全部26个验证钩子 + 九阶段大事 + 出生资料核对 + 开放式反馈。",
+      "sections": ["birth", "verification", "life_stages", "open"]
+    },
+    "compact": {
+      "label": "精简版",
+      "intro": "精简核对：出生资料 + 精选秒验/回忆/性格钩子 + 常问问题(选答) + 阶段大事要点 + 开放式反馈。",
+      "sections": ["birth", "verification", "common", "life_stages", "open"]
+    }
+  },
+  "sections": {
+    "birth": {
+      "title": "出生资料（核对 / 补全）",
+      "instruction": "排盘采用下记资料；如有误请直接在“改正”列更正。未给出的请补全。",
+      "type": "fields",
+      "fields": [
+        {"key": "solar_date", "label": "阳历生日", "hint": "YYYY-MM-DD", "prefill_from": "input.datetime", "corrigible": true},
+        {"key": "lunar_date", "label": "农历生日（若只知农历）", "hint": "YYYY-MM-DD，注明闰月", "prefill_from": null, "corrigible": true},
+        {"key": "time", "label": "出生时辰", "hint": "几点或大致时间", "prefill_from": "input.datetime", "corrigible": true},
+        {"key": "sex", "label": "性别", "hint": "男 / 女", "prefill_from": "input.sex", "corrigible": true},
+        {"key": "birthplace", "label": "出生地", "hint": "省份城市或经纬度（用于真太阳时）", "prefill_from": "input.birthplace", "corrigible": true},
+        {"key": "alive", "label": "在世状态", "hint": "在世 / 已故（已故给出世年份）", "prefill_from": null, "corrigible": true},
+        {"key": "path", "label": "采用路径", "hint": "子平（默认）/ 真宗子平 / 盲派", "prefill_from": "analysis.method", "corrigible": true}
+      ]
+    },
+    "verification": {
+      "title": "核对清单（断语逐条反馈）",
+      "instruction": "每条为本命已给出的断语或通用核对问题：在“反馈 / 实际情况”列填真实情况，在“吻合?”勾选。过去事件按记忆填；C档未来应期可先留空、到点回填。",
+      "type": "hooks",
+      "include": {
+        "full": {"tiers": ["A", "B", "C", "D"]},
+        "compact": {
+          "hook_ids": ["A01", "A02", "A03", "A05", "A06", "A08", "B01", "B02", "B03", "B07", "D01", "D02", "D03"]
+        }
+      },
+      "columns": ["feedback", "match"]
+    },
+    "common": {
+      "title": "常问问题补充反馈",
+      "instruction": "如对方曾提出过下列问题，可对应补充实际结果；未涉及可跳过。",
+      "type": "common_questions",
+      "include": {"compact": {"max_items": 6}},
+      "columns": ["feedback", "match"]
+    },
+    "life_stages": {
+      "title": "九阶段大事核对",
+      "instruction": "每阶段先看“本命结论”，再逐项填反馈。模板问题只作回忆引导，不是已发生或必然发生的事实。",
+      "type": "stages",
+      "include": {
+        "full": {"stage_ids": ["S01", "S02", "S03", "S04", "S05", "S06", "S07", "S08", "S09"]},
+        "compact": {"headline_only": true}
+      },
+      "columns": ["feedback", "match"]
+    },
+    "open": {
+      "title": "开放式反馈",
+      "instruction": "任何其他应验/未应验、重大事件或人生关键节点，按“年份：事件，结果”逐行填写。",
+      "type": "fields",
+      "fields": [
+        {"key": "extra_events", "label": "其他大事 / 反馈", "hint": "按“年份：事件，结果”逐行", "prefill_from": null, "multiline": true}
+      ]
+    }
+  }
+}

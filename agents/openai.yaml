@@ -1,4 +1,4 @@
 interface:
   display_name: "八字命理分析"
-  short_description: "使用子平格局、真宗子平与盲派读象进行四柱排盘和传统命理直断分析"
-  default_prompt: "Use $bazi to排出我的四柱并按子平或盲派方法进行直断分析。"
+  short_description: "离线排盘、传统命理分析，并生成带清单和规则关系 K 线的 HTML 报告"
+  default_prompt: "Use $bazi to排出我的四柱并按子平或盲派方法分析；需要时生成离线 HTML 命盘报告。"

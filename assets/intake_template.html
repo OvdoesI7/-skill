@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>案例积累提问表</title>
+<style>
+  :root { --ink:#2a2a2a; --muted:#777; --line:#e3e0d8; --natal:#fdf6ec; --accent:#8b5e3c; --ok:#2e7d32; --no:#c62828; --maybe:#b26a00; }
+  * { box-sizing:border-box; }
+  body { font:15px/1.7 "Microsoft YaHei",system-ui,sans-serif; color:var(--ink); max-width:860px; margin:0 auto; padding:16px; background:#fff; }
+  h1 { font-size:22px; margin:8px 0 4px; }
+  h2 { font-size:17px; margin:28px 0 6px; border-bottom:1px solid var(--line); padding-bottom:4px; }
+  h3 { font-size:15px; margin:18px 0 4px; color:var(--accent); }
+  .muted { color:var(--muted); font-size:13px; }
+  #meta { margin:4px 0; }
+  #disclaimer { background:#f7f3ec; border:1px solid var(--line); padding:8px 10px; font-size:13px; border-radius:6px; }
+  ol#instructions { margin:10px 0 0; padding-left:22px; }
+  ol#instructions li { margin:2px 0; }
+  table { width:100%; border-collapse:collapse; margin:8px 0 14px; }
+  th, td { border:1px solid var(--line); padding:6px 8px; text-align:left; vertical-align:top; }
+  th { background:#f5f2ec; font-weight:600; white-space:nowrap; }
+  .nat { background:var(--natal); }
+  .nat .tag { color:var(--accent); font-size:12px; margin-left:6px; }
+  textarea, input[type=text] { width:100%; font:inherit; padding:4px 6px; border:1px solid #cfcbbf; border-radius:4px; resize:vertical; }
+  textarea { min-height:34px; }
+  .rowq { font-size:13.5px; }
+  .match { display:flex; gap:6px; flex-wrap:wrap; margin-top:4px; }
+  .match button { border:1px solid #cfcbbf; background:#fff; color:var(--ink); padding:2px 10px; border-radius:14px; font-size:12.5px; cursor:pointer; }
+  .match button.sel-o { background:#e8f5e9; border-color:var(--ok); color:var(--ok); }
+  .match button.sel-x { background:#fdecea; border-color:var(--no); color:var(--no); }
+  .match button.sel-u { background:#fff3e0; border-color:var(--maybe); color:var(--maybe); }
+  .note { color:var(--muted); font-size:12.5px; }
+  .bar { position:sticky; bottom:0; background:#fff; border-top:1px solid var(--line); padding:10px 0; display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+  button.main { background:var(--accent); color:#fff; border:0; padding:8px 16px; border-radius:6px; font-size:14px; cursor:pointer; }
+  button.ghost { background:#fff; border:1px solid #cfcbbf; padding:8px 14px; border-radius:6px; font-size:13px; cursor:pointer; }
+  #exportArea { width:100%; height:220px; margin-top:10px; font:12px/1.5 monospace; }
+  #toast { position:fixed; bottom:70px; left:50%; transform:translateX(-50%); background:#333; color:#fff; padding:6px 14px; border-radius:20px; font-size:13px; opacity:0; transition:opacity .3s; pointer-events:none; }
+  #progress { font-size:13px; color:var(--muted); }
+  #footnote { color:var(--muted); font-size:12.5px; margin-top:4px; }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title"></h1>
+  <p class="muted" id="meta"></p>
+  <p id="disclaimer"></p>
+</header>
+<ol id="instructions"></ol>
+
+<section id="birth"></section>
+<section id="sections"></section>
+<section id="open"></section>
+
+<footer>
+  <div class="bar">
+    <button class="main" id="copyBtn">复制填写结果</button>
+    <button class="ghost" id="downloadBtn">下载 .md</button>
+    <button class="ghost" id="clearBtn">清空已填</button>
+    <span id="progress"></span>
+  </div>
+  <textarea id="exportArea" readonly hidden></textarea>
+  <p id="footnote"></p>
+</footer>
+<div id="toast"></div>
+
+<script>
+const I = __INTAKE_JSON__;
+const MATCH_OPTS = I.columns.match_options;
+const MARKS = ['x','X','√','✓'];
+const LS_KEY = 'intake:' + I.meta.case_id + ':' + I.meta.mode_label;
+
+function el(tag, attrs, text) {
+  const node = document.createElement(tag);
+  if (attrs) for (const k in attrs) node.setAttribute(k, attrs[k]);
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+function $(id) { return document.getElementById(id); }
+
+/* ---------- state: localStorage autosave ---------- */
+let state = { birth: {}, rows: {}, open: '' };
+function save() {
+  try { localStorage.setItem(LS_KEY, JSON.stringify(state)); } catch (e) {}
+  let done = 0, total = 0;
+  for (const s of I.sections) {
+    const groups = s.groups || [{ rows: s.rows || [] }];
+    for (const g of groups) for (const r of g.rows) {
+      total++;
+      if (state.rows[r.id] && (state.rows[r.id].feedback || state.rows[r.id].match)) done++;
+    }
+  }
+  $('progress').textContent = '已填 ' + done + '/' + total;
+}
+function loadState() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(LS_KEY) || 'null');
+    if (saved) state = saved;
+  } catch (e) {}
+}
+
+/* ---------- rendering ---------- */
+function renderMeta() {
+  $('title').textContent = '案例积累提问表（' + I.meta.mode_label + '）';
+  $('meta').textContent = '案例编号：' + I.meta.case_id + ' ｜ 生成时间：' + I.meta.generated_at;
+  $('disclaimer').textContent = I.meta.disclaimer;
+  const ol = $('instructions');
+  I.meta.instructions.forEach(t => ol.appendChild(el('li', null, t)));
+  $('footnote').textContent = '填好后点「复制填写结果」，把复制的文本原样发回命理师；或点「下载 .md」保存成文件。';
+}
+
+function renderBirth() {
+  const sec = $('birth');
+  sec.appendChild(el('h2', null, I.birth.title));
+  sec.appendChild(el('p', { class: 'muted' }, I.birth.instruction));
+  const table = el('table');
+  const head = el('tr');
+  head.appendChild(el('th', null, '项目'));
+  head.appendChild(el('th', null, '记录（可直接修改）'));
+  head.appendChild(el('th', null, '如有误请改正'));
+  table.appendChild(head);
+  I.birth.fields.forEach(f => {
+    const value = state.birth[f.key] !== undefined ? state.birth[f.key] : f.value;
+    const tr = el('tr');
+    tr.appendChild(el('td', null, f.label));
+    const td = el('td');
+    const input = el('input', { type: 'text', value: value || '（待补）' });
+    input.addEventListener('input', () => { state.birth[f.key] = input.value; save(); });
+    td.appendChild(input);
+    tr.appendChild(td);
+    tr.appendChild(el('td', null, ''));
+    table.appendChild(tr);
+  });
+  sec.appendChild(table);
+}
+
+function rowCells(tr, row) {
+  const tq = el('td', { class: 'rowq' }, row.text);
+  tq.appendChild(el('span', { class: 'tag' }, row.natal ? '本命结论' : ''));
+  tr.appendChild(tq);
+  const td = el('td');
+  const textarea = el('textarea', { placeholder: '在此填写实际情况，不清楚写“不确定”' });
+  const saved = state.rows[row.id] || {};
+  textarea.value = saved.feedback || '';
+  textarea.addEventListener('input', () => {
+    state.rows[row.id] = Object.assign(state.rows[row.id] || {}, { feedback: textarea.value });
+    save();
+  });
+  td.appendChild(textarea);
+  const wrap = el('div', { class: 'match' });
+  MATCH_OPTS.forEach(opt => {
+    const btn = el('button', { 'data-opt': opt }, opt);
+    const apply = () => {
+      wrap.querySelectorAll('button').forEach(b => b.className = '');
+      btn.classList.add('sel-' + (opt === '是' ? 'o' : opt === '否' ? 'x' : 'u'));
+      state.rows[row.id] = Object.assign(state.rows[row.id] || {}, { match: opt });
+      save();
+    };
+    if (saved.match === opt) apply();
+    btn.addEventListener('click', () => {
+      const next = state.rows[row.id] && state.rows[row.id].match === opt ? '' : opt;
+      state.rows[row.id] = Object.assign(state.rows[row.id] || {}, { match: next });
+      wrap.querySelectorAll('button').forEach(b => b.className = '');
+      if (next) btn.classList.add('sel-' + (opt === '是' ? 'o' : opt === '否' ? 'x' : 'u'));
+      save();
+    });
+    wrap.appendChild(btn);
+  });
+  td.appendChild(wrap);
+  tr.appendChild(td);
+}
+
+function renderSections() {
+  const wrap = $('sections');
+  I.sections.forEach(s => {
+    const sec = el('section');
+    sec.appendChild(el('h2', null, s.title));
+    sec.appendChild(el('p', { class: 'muted' }, s.instruction));
+    const groups = s.groups || [{ rows: s.rows || [] }];
+    groups.forEach(g => {
+      if (g.header) sec.appendChild(el('h3', null, g.header));
+      if (g.hint) sec.appendChild(el('p', { class: 'note' }, '核对方式：' + g.hint));
+      const table = el('table');
+      const head = el('tr');
+      head.appendChild(el('th', null, '编号'));
+      head.appendChild(el('th', null, '断语 / 核对问题'));
+      head.appendChild(el('th', null, I.columns.feedback_label + ' + ' + I.columns.match_label));
+      table.appendChild(head);
+      g.rows.forEach(row => {
+        const tr = el('tr', { class: row.natal ? 'nat' : '' });
+        tr.appendChild(el('td', null, row.id));
+        rowCells(tr, row);
+        table.appendChild(tr);
+      });
+      sec.appendChild(table);
+      if (g.note) sec.appendChild(el('p', { class: 'note' }, '注：' + g.note));
+    });
+    wrap.appendChild(sec);
+  });
+}
+
+function renderOpen() {
+  const sec = $('open');
+  sec.appendChild(el('h2', null, I.open.title));
+  sec.appendChild(el('p', { class: 'muted' }, I.open.instruction));
+  const table = el('table');
+  const head = el('tr');
+  head.appendChild(el('th', null, '项目'));
+  head.appendChild(el('th', null, '记录'));
+  table.appendChild(head);
+  const tr = el('tr');
+  tr.appendChild(el('td', null, I.open.label));
+  const td = el('td');
+  const ta = el('textarea', { placeholder: '按“年份：事件，结果”逐行填写' });
+  ta.value = state.open || '';
+  ta.addEventListener('input', () => { state.open = ta.value; save(); });
+  td.appendChild(ta);
+  tr.appendChild(td);
+  table.appendChild(tr);
+  sec.appendChild(table);
+}
+
+/* ---------- export: markdown compatible with archive_case_intake --filled-md ---------- */
+function matchCell(opt) {
+  const chosen = state.rows[opt.rowId] && state.rows[opt.rowId].match === opt.value;
+  return opt.value + ' [' + (chosen ? 'x' : ' ') + ']';
+}
+function exportMarkdown() {
+  const L = [];
+  L.push('# 案例积累提问表（' + I.meta.mode_label + '）');
+  L.push('> 案例编号：`' + I.meta.case_id + '` ｜ 生成时间：' + I.meta.generated_at);
+  L.push('> ' + I.meta.disclaimer);
+  L.push('');
+  L.push('## 出生资料（核对 / 补全）');
+  L.push('> ' + I.birth.instruction);
+  L.push('| 项目 | 记录 | 如有误请改正 |');
+  L.push('|------|------|--------------|');
+  I.birth.fields.forEach(f => {
+    const value = state.birth[f.key] !== undefined ? state.birth[f.key] : f.value;
+    L.push('| ' + f.label + ' | ' + (value || '（待补）') + ' |  |');
+  });
+  L.push('');
+  I.sections.forEach(s => {
+    L.push('## ' + s.title);
+    L.push('> ' + s.instruction);
+    const groups = s.groups || [{ rows: s.rows || [] }];
+    groups.forEach(g => {
+      if (g.header) L.push('### ' + g.header);
+      if (g.hint) L.push('> 核对方式：' + g.hint);
+      L.push('| 编号 | 断语 / 核对问题 | ' + I.columns.feedback_label + ' | ' + I.columns.match_label + ' |');
+      L.push('|------|-----------------|-----------------|-------|');
+      g.rows.forEach(row => {
+        const rec = state.rows[row.id] || {};
+        const options = MATCH_OPTS.map(value => matchCell({ rowId: row.id, value })).join('　');
+        L.push('| ' + row.id + ' | ' + row.text + ' | ' + (rec.feedback || '') + ' | ' + options + ' |');
+      });
+      if (g.note) L.push('| _注_ | ' + g.note + ' |  |  |');
+    });
+    L.push('');
+  });
+  L.push('## 开放式反馈');
+  L.push('> ' + I.open.instruction);
+  L.push('| 项目 | 记录 | 如有误请改正 |');
+  L.push('|------|------|--------------|');
+  L.push('| ' + I.open.label + ' | ' + (state.open || '') + ' |  |');
+  L.push('');
+  L.push('---');
+  L.push('> 填好后请原样发回；命理师将归档到 database/cases_user.json（独立数据集，不影响既有案例库）。');
+  return L.join('\n');
+}
+
+function toast(msg) {
+  const t = $('toast');
+  t.textContent = msg;
+  t.style.opacity = 1;
+  setTimeout(() => { t.style.opacity = 0; }, 1800);
+}
+function copyText(text) {
+  const area = $('exportArea');
+  area.hidden = false;
+  area.value = text;
+  area.focus();
+  area.select();
+  area.setSelectionRange(0, text.length);
+  try {
+    const ok = document.execCommand('copy');
+    if (ok) { toast('已复制，请粘贴回传给命理师'); return; }
+  } catch (e) {}
+  toast('自动复制失败，请手动复制下方文本');
+}
+
+/* ---------- init ---------- */
+loadState();
+renderMeta();
+renderBirth();
+renderSections();
+renderOpen();
+save();
+
+$('copyBtn').addEventListener('click', () => copyText(exportMarkdown()));
+$('downloadBtn').addEventListener('click', () => {
+  const blob = new Blob([exportMarkdown()], { type: 'text/markdown;charset=utf-8' });
+  const a = el('a', { href: URL.createObjectURL(blob), download: I.meta.case_id + '-' + I.meta.mode_label + '.md' });
+  document.body.appendChild(a);
+  a.click();
+  URL.revokeObjectURL(a.href);
+  a.remove();
+});
+$('clearBtn').addEventListener('click', () => {
+  if (!confirm('确定清空当前已填内容？此操作不可恢复。')) return;
+  state = { birth: {}, rows: {}, open: '' };
+  try { localStorage.removeItem(LS_KEY); } catch (e) {}
+  $('birth').innerHTML = '';
+  $('sections').innerHTML = '';
+  $('open').innerHTML = '';
+  renderBirth(); renderSections(); renderOpen(); save();
+  toast('已清空');
+});
+</script>
+</body>
+</html>

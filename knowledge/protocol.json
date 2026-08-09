@@ -1,0 +1,62 @@
+{
+  "name": "八字分析证据与案例协议",
+  "schema_version": "1.0.0",
+  "purpose": "统一案例索引、证据、置信度和反馈隔离；不替代或删减原始案例。",
+  "vocabularies": {
+    "methods": ["ziping", "zhenzong", "mangpai"],
+    "confidence": ["high", "medium", "low", "missing"],
+    "evidence_type": [
+      "rule",
+      "chart_relation",
+      "case",
+      "classical_text",
+      "modern_text",
+      "community_summary",
+      "case_derived"
+    ],
+    "feedback_status": [
+      "no_feedback",
+      "reported_match",
+      "reported_mismatch",
+      "unresolved"
+    ]
+  },
+  "case_contract": {
+    "required": [
+      "id",
+      "schema_version",
+      "source",
+      "chart",
+      "method",
+      "claims",
+      "raw_record"
+    ],
+    "source_required": ["dataset", "label", "source_type"],
+    "chart_required": ["pillars"],
+    "claim_required": [
+      "topic",
+      "prediction_before_feedback",
+      "feedback_after_prediction",
+      "feedback_status",
+      "triggers",
+      "event_years",
+      "evidence",
+      "confidence"
+    ]
+  },
+  "output_contract": {
+    "claim_required": ["claim", "method", "evidence", "confidence"],
+    "rules": [
+      "每项结论必须标注流派，不跨流派静默合并。",
+      "confidence 只使用统一词汇表；case-backed 属于 evidence_type，不属于 confidence。",
+      "反馈不得写入 prediction_before_feedback，也不得反向改写已经给出的预测。",
+      "单个案例只能作为 case_derived 证据，不能单独证明通用规则。",
+      "找不到依据时 confidence 必须为 missing，并明确依据缺失。"
+    ]
+  },
+  "preservation": {
+    "source_datasets_are_immutable": true,
+    "normalized_cases_must_embed_raw_record": true,
+    "normalized_case_count_must_equal_source_count": true
+  }
+}

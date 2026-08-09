@@ -222,6 +222,10 @@ def chart(dt: datetime, offset: int = 8, zi_hour: bool = True,
         raise ValueError("dayun_count must be positive")
     solar_dt, correction = (true_solar_time(dt, longitude, offset)
                             if longitude is not None else (dt, None))
+    # Policy: year/month and luck-cycle boundaries use local civil time at the
+    # supplied UTC offset (the mainstream calendar convention). True solar
+    # time is reserved for day/hour when a longitude is supplied.
+    boundary_dt = dt
     year = dt.year - (1 if dt < term_time(dt.year, "立春", offset) else 0)
     month, month_boundary = month_ganzhi(dt, offset)
     day = day_ganzhi(solar_dt, zi_hour)
@@ -236,6 +240,22 @@ def chart(dt: datetime, offset: int = 8, zi_hour: bool = True,
         warnings.append(f"出生时刻距{nearest_name}不足48小时，须用权威历书复核月柱边界")
     if longitude is None:
         warnings.append("未提供出生地经度，时柱未作真太阳时校正")
+    else:
+        # If civil and apparent solar clocks fall on opposite sides of a term,
+        # make the convention visible so callers can independently verify it.
+        for boundary_year in range(dt.year - 1, dt.year + 2):
+            for name in JIE:
+                term = term_time(boundary_year, name, offset)
+                civil_side = dt >= term
+                solar_side = solar_dt >= term
+                if civil_side != solar_side:
+                    warnings.append(
+                        f"真太阳时校正使出生时刻跨越{name}边界，日/时柱与年/月柱节气归属可能不一致，须用权威历书复核"
+                    )
+                    break
+            else:
+                continue
+            break
     if not 1900 <= dt.year <= 2100:
         warnings.append("日期超出1900-2100回归测试范围")
     if sex is not None or direction is not None:
@@ -246,13 +266,15 @@ def chart(dt: datetime, offset: int = 8, zi_hour: bool = True,
         "solar_time_correction_minutes": round(correction, 3) if correction is not None else None,
         "policy": {"year_boundary": "lichun", "day_boundary": "zi-hour" if zi_hour else "midnight",
                    "timezone_offset": offset, "solar_term_model": "meeus-low-precision-v1",
-                   "true_solar_time": longitude is not None},
+                   "true_solar_time": longitude is not None,
+                   "year_month_boundary_time_basis": "civil-time",
+                   "day_hour_time_basis": "true-solar-time" if longitude is not None else "civil-time"},
         "year": year_pillar,
         "month": month,
         "month_boundary": month_boundary,
         "day": day,
         "hour": hour_ganzhi(day, solar_dt.hour),
-        "dayun": dayun(dt, month, year_pillar[0], offset, sex, direction, dayun_count),
+        "dayun": dayun(boundary_dt, month, year_pillar[0], offset, sex, direction, dayun_count),
         "warnings": warnings
     }
     result["details"] = {

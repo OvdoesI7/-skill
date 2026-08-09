@@ -1,0 +1,2689 @@
+{
+  "name": "八字命例无损规范化索引",
+  "schema_version": "1.0.0",
+  "source_counts": {
+    "cases.json": 44,
+    "cases_mangpai.json": 10
+  },
+  "total": 54,
+  "cases": [
+    {
+      "id": "ziping-001",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平·定真论",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "己未",
+          "戊辰",
+          "甲寅",
+          "癸酉"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "财多身旺",
+          "prediction_before_feedback": "甲以戊己为财，年月建居财库，当生年又得己未土重，乃天元贵人带财。合甲寅禄日建，其官禄财多官旺，则多称意也。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [
+            "财多身旺，力能任财则为福。财官旺而身亦旺，名利双收。"
+          ],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平·定真论"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 1,
+        "来源": "渊海子平·定真论",
+        "类别": "财多身旺",
+        "八字": "己未 戊辰 甲寅 癸酉",
+        "日主": "甲木",
+        "格局": "偏财格",
+        "旺衰": "身旺",
+        "用神": "财星/官星",
+        "关键断语": "甲以戊己为财，年月建居财库，当生年又得己未土重，乃天元贵人带财。合甲寅禄日建，其官禄财多官旺，则多称意也。",
+        "分析": "财多身旺，力能任财则为福。财官旺而身亦旺，名利双收。",
+        "结论": "富命"
+      }
+    },
+    {
+      "id": "ziping-002",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平·定真论",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "乙酉",
+          "壬午",
+          "壬午",
+          "癸卯"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "财旺身弱",
+          "prediction_before_feedback": "壬癸以丙丁为财，午月自恃财旺之，丁逢火禄之乡，壬癸胎元绝之地，为身弱不能任重财。见壬癸为比肩分财，故因妻以致祸，卒死牢狱之中。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [
+            "财多身弱，富屋贫人。比肩分财不但不能聚财，反因财致祸。"
+          ],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平·定真论"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 2,
+        "来源": "渊海子平·定真论",
+        "类别": "财旺身弱",
+        "八字": "乙酉 壬午 壬午 癸卯",
+        "日主": "壬水",
+        "格局": "正财格",
+        "旺衰": "身弱",
+        "用神": "比劫/印星",
+        "关键断语": "壬癸以丙丁为财，午月自恃财旺之，丁逢火禄之乡，壬癸胎元绝之地，为身弱不能任重财。见壬癸为比肩分财，故因妻以致祸，卒死牢狱之中。",
+        "分析": "财多身弱，富屋贫人。比肩分财不但不能聚财，反因财致祸。",
+        "结论": "因财致祸，卒死牢狱"
+      }
+    },
+    {
+      "id": "ziping-003",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平·喜忌篇",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "甲申",
+          "丙寅",
+          "乙卯",
+          "辛巳"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "时上一位贵格",
+          "prediction_before_feedback": "日干旺，时上偏官，月上制伏，得其中和，故为贵矣。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [
+            "时上一位七杀为贵格，月上丙火伤官制杀，身旺杀有制化，大贵。"
+          ],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平·喜忌篇"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 3,
+        "来源": "渊海子平·喜忌篇",
+        "类别": "时上一位贵格",
+        "八字": "甲申 丙寅 乙卯 辛巳",
+        "日主": "乙木",
+        "格局": "时上偏官格",
+        "旺衰": "身旺（月令建禄）",
+        "用神": "七杀为权",
+        "人物": "史弥远",
+        "关键断语": "日干旺，时上偏官，月上制伏，得其中和，故为贵矣。",
+        "分析": "时上一位七杀为贵格，月上丙火伤官制杀，身旺杀有制化，大贵。",
+        "结论": "大贵之命"
+      }
+    },
+    {
+      "id": "ziping-004",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平·喜忌篇",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "丙戌",
+          "戊戌",
+          "甲午",
+          "己巳"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "杂气财官格",
+          "prediction_before_feedback": "杂气财官格，此命用辛官，己为财，戌中有辛金余气，戊己土财旺生官，所以富贵两全。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [
+            "戌月杂气，辛官己财均透，财旺生官，富贵双全。"
+          ],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平·喜忌篇"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 4,
+        "来源": "渊海子平·喜忌篇",
+        "类别": "杂气财官格",
+        "八字": "丙戌 戊戌 甲午 己巳",
+        "日主": "甲木",
+        "格局": "杂气财官格",
+        "旺衰": "身旺（得食伤生财）",
+        "用神": "财官",
+        "人物": "史太师",
+        "关键断语": "杂气财官格，此命用辛官，己为财，戌中有辛金余气，戊己土财旺生官，所以富贵两全。",
+        "分析": "戌月杂气，辛官己财均透，财旺生官，富贵双全。",
+        "结论": "富贵两全"
+      }
+    },
+    {
+      "id": "ziping-005",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平·喜忌篇",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "辛丑",
+          "壬辰",
+          "丙戌",
+          "乙未"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "官印格",
+          "prediction_before_feedback": "行官印运，早年登科，仕至御史。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [
+            "辰戌丑未四库全，官印相生，行官印运发贵。"
+          ],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平·喜忌篇"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 5,
+        "来源": "渊海子平·喜忌篇",
+        "类别": "官印格",
+        "八字": "辛丑 壬辰 丙戌 乙未",
+        "日主": "丙火",
+        "格局": "官印格",
+        "旺衰": "中和偏旺",
+        "人物": "邵囱",
+        "关键断语": "行官印运，早年登科，仕至御史。",
+        "分析": "辰戌丑未四库全，官印相生，行官印运发贵。",
+        "结论": "早年登科，仕至御史"
+      }
+    },
+    {
+      "id": "ziping-006",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平·喜忌篇",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "辛未",
+          "辛丑",
+          "庚戌",
+          "庚辰"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "比劫重土重金埋",
+          "prediction_before_feedback": "此人虽亦辰戌丑未全，奈比劫多，又土重金埋，行酉运身旺，背逐之乡，所以刀笔，功名无成，自今鳏独。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [
+            "虽四库全，但比劫重重，土重埋金，用神被困。行酉运虽有身旺但背逐之乡，功名无成。"
+          ],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平·喜忌篇"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 6,
+        "来源": "渊海子平·喜忌篇",
+        "类别": "比劫重土重金埋",
+        "八字": "辛未 辛丑 庚戌 庚辰",
+        "日主": "庚金",
+        "格局": "杂气",
+        "旺衰": "土重金埋（身弱）",
+        "关键断语": "此人虽亦辰戌丑未全，奈比劫多，又土重金埋，行酉运身旺，背逐之乡，所以刀笔，功名无成，自今鳏独。",
+        "分析": "虽四库全，但比劫重重，土重埋金，用神被困。行酉运虽有身旺但背逐之乡，功名无成。",
+        "结论": "功名无成，鳏独"
+      }
+    },
+    {
+      "id": "ziping-007",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平·喜忌篇",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "壬申",
+          "辛亥",
+          "己巳",
+          "丙寅"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "四孟凶局",
+          "prediction_before_feedback": "此命先荣后辱，己用甲为官亥中有甲木长生，己用壬为财申中有壬水长生，己用丙为印绶寅中有丙火长生，此为四孟凶局。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [
+            "四孟俱全本是吉象，但组合不当反成凶局。先荣后辱。"
+          ],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平·喜忌篇"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 7,
+        "来源": "渊海子平·喜忌篇",
+        "类别": "四孟凶局",
+        "八字": "壬申 辛亥 己巳 丙寅",
+        "日主": "己土",
+        "格局": "四孟格",
+        "旺衰": "中和偏弱",
+        "关键断语": "此命先荣后辱，己用甲为官亥中有甲木长生，己用壬为财申中有壬水长生，己用丙为印绶寅中有丙火长生，此为四孟凶局。",
+        "分析": "四孟俱全本是吉象，但组合不当反成凶局。先荣后辱。",
+        "结论": "先荣后辱"
+      }
+    },
+    {
+      "id": "ziping-008",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平·喜忌篇",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "己未",
+          "壬申",
+          "戊子",
+          "庚申"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "食神专旺格",
+          "prediction_before_feedback": "戊以庚为食神，其中有庚金建禄。戊土用水为财，申中有水长生乃财旺也。戊用乙为官星，庚能合卯中乙木为戊土官贵气。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [
+            "食神专旺，财官俱藏于食神之支，食神合官护财，大贵之格。"
+          ],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平·喜忌篇"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 8,
+        "来源": "渊海子平·喜忌篇",
+        "类别": "食神专旺格",
+        "八字": "己未 壬申 戊子 庚申",
+        "日主": "戊土",
+        "格局": "食神专旺格",
+        "旺衰": "身旺",
+        "人物": "谢丞相",
+        "关键断语": "戊以庚为食神，其中有庚金建禄。戊土用水为财，申中有水长生乃财旺也。戊用乙为官星，庚能合卯中乙木为戊土官贵气。",
+        "分析": "食神专旺，财官俱藏于食神之支，食神合官护财，大贵之格。",
+        "结论": "贵为丞相"
+      }
+    },
+    {
+      "id": "ziping-009",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平·喜忌篇",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "丙辰",
+          "甲午",
+          "己未",
+          "丁卯"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "印绶格遭极刑",
+          "prediction_before_feedback": "此命月生日干为印绶，系高和尚命，大运丁酉，流年壬午，当年三十岁，至元十九年三月二十四日遭极刑，故谓印生逢死绝之运，又见壬来破印也。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [
+            "印绶格本为清贵，但行死绝之运，流年壬水来破印（财坏印），遭极刑。"
+          ],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平·喜忌篇"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 9,
+        "来源": "渊海子平·喜忌篇",
+        "类别": "印绶格遭极刑",
+        "八字": "丙辰 甲午 己未 丁卯",
+        "日主": "己土",
+        "格局": "正印格",
+        "旺衰": "印旺身旺",
+        "人物": "高和尚",
+        "关键断语": "此命月生日干为印绶，系高和尚命，大运丁酉，流年壬午，当年三十岁，至元十九年三月二十四日遭极刑，故谓印生逢死绝之运，又见壬来破印也。",
+        "分析": "印绶格本为清贵，但行死绝之运，流年壬水来破印（财坏印），遭极刑。",
+        "结论": "三十岁遭极刑"
+      }
+    },
+    {
+      "id": "ziping-010",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平·喜忌篇",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "甲子",
+          "丙子",
+          "癸丑",
+          "壬子"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "归禄格",
+          "prediction_before_feedback": "子多为聚福归禄矣。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [
+            "子水多聚，归禄于时，为聚福归禄。"
+          ],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平·喜忌篇"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 10,
+        "来源": "渊海子平·喜忌篇",
+        "类别": "归禄格",
+        "八字": "甲子 丙子 癸丑 壬子",
+        "日主": "癸水",
+        "格局": "归禄格",
+        "旺衰": "身旺",
+        "人物": "张都统",
+        "关键断语": "子多为聚福归禄矣。",
+        "分析": "子水多聚，归禄于时，为聚福归禄。",
+        "结论": "贵命"
+      }
+    },
+    {
+      "id": "ziping-011",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平·喜忌篇",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "丙子",
+          "甲午",
+          "壬辰",
+          "甲辰"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "壬骑龙背",
+          "prediction_before_feedback": "术士见其早年利考，皆作壬骑龙背格，许其堪青紫。余独以财格看，谓酉戌运不善，至此果不禄，且无嗣。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [
+            "壬辰日生，辰字多可暗冲戌中官库。但酉戌运不善导致不禄。"
+          ],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平·喜忌篇"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 11,
+        "来源": "渊海子平·喜忌篇",
+        "类别": "壬骑龙背",
+        "八字": "丙子 甲午 壬辰 甲辰",
+        "日主": "壬水",
+        "格局": "壬骑龙背格",
+        "旺衰": "中和",
+        "关键断语": "术士见其早年利考，皆作壬骑龙背格，许其堪青紫。余独以财格看，谓酉戌运不善，至此果不禄，且无嗣。",
+        "分析": "壬辰日生，辰字多可暗冲戌中官库。但酉戌运不善导致不禄。",
+        "结论": "早年利考，酉戌运不禄无嗣"
+      }
+    },
+    {
+      "id": "ziping-012",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平·喜忌篇",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "庚子",
+          "庚辰",
+          "庚申",
+          "丁丑"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "专旺格",
+          "prediction_before_feedback": "丁卯出戎边土，得十四官诰。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平·喜忌篇"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 12,
+        "来源": "渊海子平·喜忌篇",
+        "类别": "专旺格",
+        "八字": "庚子 庚辰 庚申 丁丑",
+        "日主": "庚金",
+        "人物": "王都统制",
+        "关键断语": "丁卯出戎边土，得十四官诰。",
+        "结论": "武贵，得十四官诰"
+      }
+    },
+    {
+      "id": "ziping-013",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平·喜忌篇",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "乙丑",
+          "己丑",
+          "癸丑",
+          "癸丑"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "丑遥巳格",
+          "prediction_before_feedback": "乃是叶侍郎之命",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平·喜忌篇"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 13,
+        "来源": "渊海子平·喜忌篇",
+        "类别": "丑遥巳格",
+        "八字": "乙丑 己丑 癸丑 癸丑",
+        "人物": "叶侍郎",
+        "关键断语": "乃是叶侍郎之命",
+        "结论": "贵为侍郎"
+      }
+    },
+    {
+      "id": "ziping-014",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平·喜忌篇",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "丁丑",
+          "癸丑",
+          "辛丑",
+          "己丑"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "丑遥巳格",
+          "prediction_before_feedback": "贵为通判",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平·喜忌篇"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 14,
+        "来源": "渊海子平·喜忌篇",
+        "类别": "丑遥巳格",
+        "八字": "丁丑 癸丑 辛丑 己丑",
+        "人物": "王通判",
+        "结论": "贵为通判"
+      }
+    },
+    {
+      "id": "ziping-015",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平·喜忌篇",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "癸丑",
+          "乙丑",
+          "癸丑",
+          "癸亥"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "丑遥巳格",
+          "prediction_before_feedback": "白手发财成家，乃丑遥巳格真也。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平·喜忌篇"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 15,
+        "来源": "渊海子平·喜忌篇",
+        "类别": "丑遥巳格",
+        "八字": "癸丑 乙丑 癸丑 癸亥",
+        "关键断语": "白手发财成家，乃丑遥巳格真也。",
+        "结论": "白手发财"
+      }
+    },
+    {
+      "id": "ziping-016",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平·喜忌篇",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "庚戌",
+          "戊子",
+          "壬辰",
+          "壬寅"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "拱贵格",
+          "prediction_before_feedback": "十一岁行庚寅中举，十九岁...",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平·喜忌篇"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 16,
+        "来源": "渊海子平·喜忌篇",
+        "类别": "拱贵格",
+        "八字": "庚戌 戊子 壬辰 壬寅",
+        "人物": "戴大宝",
+        "关键断语": "十一岁行庚寅中举，十九岁...",
+        "结论": "少年得志"
+      }
+    },
+    {
+      "id": "ziping-017",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平·喜忌篇",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "戊辰",
+          "庚申",
+          "辛卯",
+          "戊子"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "伤官格",
+          "prediction_before_feedback": "运行西方",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平·喜忌篇"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 17,
+        "来源": "渊海子平·喜忌篇",
+        "类别": "伤官格",
+        "八字": "戊辰 庚申 辛卯 戊子",
+        "人物": "毕甫遇",
+        "关键断语": "运行西方",
+        "结论": "伤官格行西方运成"
+      }
+    },
+    {
+      "id": "ziping-018",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平·喜忌篇",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "乙酉",
+          "辛巳",
+          "乙卯",
+          "辛巳"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "双胞胎命",
+          "prediction_before_feedback": "行戊寅运，乙卯科中式，行丁丑，是巳酉丑会金局，杀重攻身而死。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平·喜忌篇"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 18,
+        "来源": "渊海子平·喜忌篇",
+        "类别": "双胞胎命",
+        "八字": "乙酉 辛巳 乙卯 辛巳",
+        "人物": "朱举人",
+        "关键断语": "行戊寅运，乙卯科中式，行丁丑，是巳酉丑会金局，杀重攻身而死。",
+        "结论": "科举中式后死于杀重运"
+      }
+    },
+    {
+      "id": "ziping-019",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平·喜忌篇",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "乙卯",
+          "丙子",
+          "丙午",
+          "癸巳"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "日干旺格",
+          "prediction_before_feedback": "日干旺于东方",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平·喜忌篇"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 19,
+        "来源": "渊海子平·喜忌篇",
+        "类别": "日干旺格",
+        "八字": "乙卯 丙子 丙午 癸巳",
+        "人物": "祁真人",
+        "关键断语": "日干旺于东方",
+        "结论": "真人（宗教人物）"
+      }
+    },
+    {
+      "id": "ziping-020",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "癸未",
+          "乙卯",
+          "甲子",
+          "己巳"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "劫财羊刃",
+          "prediction_before_feedback": "此为劫财羊刃，甲以己为财，以乙为刃，见卯羊刃，劫而有损。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 20,
+        "来源": "渊海子平",
+        "类别": "劫财羊刃",
+        "八字": "癸未 乙卯 甲子 己巳",
+        "人物": "岳飞",
+        "关键断语": "此为劫财羊刃，甲以己为财，以乙为刃，见卯羊刃，劫而有损。",
+        "结论": "劫财羊刃格，英雄命但终有损"
+      }
+    },
+    {
+      "id": "ziping-021",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平·论倒食",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "丁未",
+          "丁未",
+          "己亥",
+          "丁卯"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "倒食七杀",
+          "prediction_before_feedback": "亥卯未木局杀重，岁逢癸亥，所以死矣。此命非但倒食七杀之祸。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平·论倒食"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 21,
+        "来源": "渊海子平·论倒食",
+        "类别": "倒食七杀",
+        "八字": "丁未 丁未 己亥 丁卯",
+        "日主": "己土",
+        "关键断语": "亥卯未木局杀重，岁逢癸亥，所以死矣。此命非但倒食七杀之祸。",
+        "结论": "死于癸亥年"
+      }
+    },
+    {
+      "id": "ziping-022",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "庚申",
+          "己卯",
+          "甲寅",
+          "丙寅"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "杀刃格",
+          "prediction_before_feedback": "甲日见卯为刃，庚为七杀。七杀本伤身，却藉卯中乙木以合庚杀，则杀刃两全，所以为贵。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 22,
+        "来源": "渊海子平",
+        "类别": "杀刃格",
+        "八字": "庚申 己卯 甲寅 丙寅",
+        "日主": "甲木",
+        "关键断语": "甲日见卯为刃，庚为七杀。七杀本伤身，却藉卯中乙木以合庚杀，则杀刃两全，所以为贵。",
+        "结论": "杀刃两全大贵"
+      }
+    },
+    {
+      "id": "ziping-023",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "戊午",
+          "戊午",
+          "戊午",
+          "甲寅"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "杀刃印格",
+          "prediction_before_feedback": "杀刃全，而又以午火为印，所以为贵",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 23,
+        "来源": "渊海子平",
+        "类别": "杀刃印格",
+        "八字": "戊午 戊午 戊午 甲寅",
+        "关键断语": "杀刃全，而又以午火为印，所以为贵",
+        "结论": "贵命"
+      }
+    },
+    {
+      "id": "ziping-024",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "辛酉",
+          "甲午",
+          "戊子",
+          "甲寅"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "杀刃印伤官破格",
+          "prediction_before_feedback": "杀刃两全而有印绶，不合年干伤官透出，运行辛卯忌见官，午中丁火为印绶，最忌伤官与财星相并。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 24,
+        "来源": "渊海子平",
+        "类别": "杀刃印伤官破格",
+        "八字": "辛酉 甲午 戊子 甲寅",
+        "关键断语": "杀刃两全而有印绶，不合年干伤官透出，运行辛卯忌见官，午中丁火为印绶，最忌伤官与财星相并。",
+        "结论": "格佳但伤官破印有损"
+      }
+    },
+    {
+      "id": "ziping-025",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "壬申",
+          "壬子",
+          "戊午",
+          "乙卯"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "刃格官制",
+          "prediction_before_feedback": "戊日刃在午，喜得乙卯时，正官制伏去了，所以为贵。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 25,
+        "来源": "渊海子平",
+        "类别": "刃格官制",
+        "八字": "壬申 壬子 戊午 乙卯",
+        "人物": "葛参政",
+        "关键断语": "戊日刃在午，喜得乙卯时，正官制伏去了，所以为贵。",
+        "结论": "贵为参政"
+      }
+    },
+    {
+      "id": "ziping-026",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "戊辰",
+          "辛酉",
+          "乙巳",
+          "丁丑"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "偏官格",
+          "prediction_before_feedback": "上杀不攻用神，虽有煞自可发福",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 26,
+        "来源": "渊海子平",
+        "类别": "偏官格",
+        "八字": "戊辰 辛酉 乙巳 丁丑",
+        "人物": "樊使命",
+        "关键断语": "上杀不攻用神，虽有煞自可发福",
+        "结论": "偏官有制不攻身可发福"
+      }
+    },
+    {
+      "id": "ziping-027",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "壬寅",
+          "壬寅",
+          "壬辰",
+          "壬寅"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "巨富命",
+          "prediction_before_feedback": "王巨富命，正谓寅多，故多发财也。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 27,
+        "来源": "渊海子平",
+        "类别": "巨富命",
+        "八字": "壬寅 壬寅 壬辰 壬寅",
+        "人物": "王巨富",
+        "关键断语": "王巨富命，正谓寅多，故多发财也。",
+        "结论": "巨富"
+      }
+    },
+    {
+      "id": "ziping-028",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平·论女命",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "癸酉",
+          "癸亥",
+          "己丑",
+          "乙亥"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "女命财重",
+          "prediction_before_feedback": "四柱财重，自分娩几乎俱亡，未岁余，父母亦亡。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平·论女命"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 28,
+        "来源": "渊海子平·论女命",
+        "类别": "女命财重",
+        "八字": "癸酉 癸亥 己丑 乙亥",
+        "关键断语": "四柱财重，自分娩几乎俱亡，未岁余，父母亦亡。",
+        "结论": "财重克身克印，自身及父母俱亡"
+      }
+    },
+    {
+      "id": "ziping-029",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "丙午",
+          "甲午",
+          "癸亥",
+          "乙卯"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "伤官残疾",
+          "prediction_before_feedback": "月上偏官，所以伤残，目盲足跛，却有文章秀气，终身贫穷矣。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 29,
+        "来源": "渊海子平",
+        "类别": "伤官残疾",
+        "八字": "丙午 甲午 癸亥 乙卯",
+        "人物": "钱应宾秀才",
+        "关键断语": "月上偏官，所以伤残，目盲足跛，却有文章秀气，终身贫穷矣。",
+        "结论": "虽有文采但残疾贫穷"
+      }
+    },
+    {
+      "id": "ziping-030",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平·喜忌篇",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "戊戌",
+          "庚申",
+          "癸酉",
+          "庚申"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "伤官佩印",
+          "prediction_before_feedback": "癸日生于七月中气之后，月时皆有庚申，自坐金局为印绶。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [
+            "印绶格，金多水浊，但印绶有力。"
+          ],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平·喜忌篇"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 30,
+        "来源": "渊海子平·喜忌篇",
+        "类别": "伤官佩印",
+        "八字": "戊戌 庚申 癸酉 庚申",
+        "日主": "癸水",
+        "关键断语": "癸日生于七月中气之后，月时皆有庚申，自坐金局为印绶。",
+        "分析": "印绶格，金多水浊，但印绶有力。",
+        "结论": "印绶格"
+      }
+    },
+    {
+      "id": "ziping-031",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "己卯",
+          "丁卯",
+          "丙辰",
+          "壬辰"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "印绶官星",
+          "prediction_before_feedback": "用卯为印，癸为官，年月在卯，日时在辰，所以官印双清。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 31,
+        "来源": "渊海子平",
+        "类别": "印绶官星",
+        "八字": "己卯 丁卯 丙辰 壬辰",
+        "日主": "丙火",
+        "关键断语": "用卯为印，癸为官，年月在卯，日时在辰，所以官印双清。",
+        "结论": "官印双清"
+      }
+    },
+    {
+      "id": "ziping-032",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "辛丑",
+          "丁酉",
+          "丁巳",
+          "丁未"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "财印格",
+          "prediction_before_feedback": "丁日见巳酉丑金局为财，丁火身弱，喜印绶发福。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 32,
+        "来源": "渊海子平",
+        "类别": "财印格",
+        "八字": "辛丑 丁酉 丁巳 丁未",
+        "关键断语": "丁日见巳酉丑金局为财，丁火身弱，喜印绶发福。",
+        "结论": "财格喜印发福"
+      }
+    },
+    {
+      "id": "ziping-033",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "乙卯",
+          "癸未",
+          "辛酉",
+          "戊子"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "身财俱旺",
+          "prediction_before_feedback": "辛日坐酉，年乙坐卯，身与财俱旺，又得癸未食神生财。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 33,
+        "来源": "渊海子平",
+        "类别": "身财俱旺",
+        "八字": "乙卯 癸未 辛酉 戊子",
+        "关键断语": "辛日坐酉，年乙坐卯，身与财俱旺，又得癸未食神生财。",
+        "结论": "身财两旺富足"
+      }
+    },
+    {
+      "id": "ziping-034",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "戊子",
+          "丁巳",
+          "甲辰",
+          "丙寅"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "食神生财",
+          "prediction_before_feedback": "甲日生于四月下旬，并透出丙丁火生其月中之戊土财，食神生财格。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 34,
+        "来源": "渊海子平",
+        "类别": "食神生财",
+        "八字": "戊子 丁巳 甲辰 丙寅",
+        "日主": "甲木",
+        "关键断语": "甲日生于四月下旬，并透出丙丁火生其月中之戊土财，食神生财格。",
+        "结论": "食神生财富格"
+      }
+    },
+    {
+      "id": "ziping-035",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平·喜忌篇",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "癸亥",
+          "癸亥",
+          "癸亥",
+          "癸亥"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "四柱纯杀",
+          "prediction_before_feedback": "露出戊字官星，斯为下矣。丐者八字。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平·喜忌篇"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 35,
+        "来源": "渊海子平·喜忌篇",
+        "类别": "四柱纯杀",
+        "八字": "癸亥 癸亥 癸亥 癸亥",
+        "关键断语": "露出戊字官星，斯为下矣。丐者八字。",
+        "结论": "四柱纯水，露出官星反而卑贱，乞丐之命"
+      }
+    },
+    {
+      "id": "ziping-036",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平·喜忌篇",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "甲申",
+          "甲戌",
+          "甲子",
+          "甲子"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "遥巳格",
+          "prediction_before_feedback": "虽然是遥巳，但年上有申中庚金冲去寅中甲木，所以不贵。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平·喜忌篇"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 36,
+        "来源": "渊海子平·喜忌篇",
+        "类别": "遥巳格",
+        "八字": "甲申 甲戌 甲子 甲子",
+        "人物": "罗御史",
+        "关键断语": "虽然是遥巳，但年上有申中庚金冲去寅中甲木，所以不贵。",
+        "结论": "贵为御史"
+      }
+    },
+    {
+      "id": "ziping-037",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "戊寅",
+          "乙卯",
+          "甲子",
+          "甲子"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "两干不杂格",
+          "prediction_before_feedback": "有些祖业，有庶生克，无子息，父母早丧。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 37,
+        "来源": "渊海子平",
+        "类别": "两干不杂格",
+        "八字": "戊寅 乙卯 甲子 甲子",
+        "关键断语": "有些祖业，有庶生克，无子息，父母早丧。",
+        "结论": "有祖业，但无子息父母早丧"
+      }
+    },
+    {
+      "id": "ziping-038",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "乙巳",
+          "乙酉",
+          "癸酉",
+          "乙卯"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "食神格化金",
+          "prediction_before_feedback": "三见乙为食，见巳酉丑合金局为印绶，又有三乙化为食神。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 38,
+        "来源": "渊海子平",
+        "类别": "食神格化金",
+        "八字": "乙巳 乙酉 癸酉 乙卯",
+        "关键断语": "三见乙为食，见巳酉丑合金局为印绶，又有三乙化为食神。",
+        "结论": "食神格化金，贵格"
+      }
+    },
+    {
+      "id": "ziping-039",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平·喜忌篇",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "丙子",
+          "己亥",
+          "戊辰",
+          "庚申"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "官杀混杂",
+          "prediction_before_feedback": "缘露了丙字，但中备卷三次。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平·喜忌篇"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 39,
+        "来源": "渊海子平·喜忌篇",
+        "类别": "官杀混杂",
+        "八字": "丙子 己亥 戊辰 庚申",
+        "关键断语": "缘露了丙字，但中备卷三次。",
+        "结论": "露出丙火偏印坏了贵气，功名受阻"
+      }
+    },
+    {
+      "id": "ziping-040",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "子平八字轻松入门",
+        "source_type": "modern_text"
+      },
+      "chart": {
+        "pillars": [
+          "甲寅",
+          "丙寅",
+          "庚申",
+          "壬子"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "四柱纯阳",
+          "prediction_before_feedback": "位高身显",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "modern_text",
+              "ref": "子平八字轻松入门"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 40,
+        "来源": "子平八字轻松入门",
+        "类别": "四柱纯阳",
+        "八字": "甲寅 丙寅 庚申 壬子",
+        "说明": "四柱纯阳偏印重例，位高身显",
+        "结论": "位高身显"
+      }
+    },
+    {
+      "id": "ziping-041",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "甲午",
+          "丁卯",
+          "戊子",
+          "戊午"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "女命清贵",
+          "prediction_before_feedback": "戊土春生则弱也，喜午时为刃以帮其身，原有福禄。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 41,
+        "来源": "渊海子平",
+        "类别": "女命清贵",
+        "八字": "甲午 丁卯 戊子 戊午",
+        "关键断语": "戊土春生则弱也，喜午时为刃以帮其身，原有福禄。",
+        "结论": "女命清贵"
+      }
+    },
+    {
+      "id": "ziping-042",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "癸卯",
+          "甲寅（娄参政）"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "刑合格",
+          "prediction_before_feedback": "乃娄参政命也",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 42,
+        "来源": "渊海子平",
+        "类别": "刑合格",
+        "八字": "癸卯 甲寅（娄参政）",
+        "关键断语": "乃娄参政命也",
+        "结论": "贵为参政"
+      }
+    },
+    {
+      "id": "ziping-043",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "己未",
+          "戊辰",
+          "甲寅",
+          "癸酉"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "财官格",
+          "prediction_before_feedback": "四柱财官印全，大贵之格",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 43,
+        "来源": "渊海子平",
+        "类别": "财官格",
+        "八字": "己未 戊辰 甲寅 癸酉",
+        "关键断语": "四柱财官印全，大贵之格",
+        "结论": "富贵双全"
+      }
+    },
+    {
+      "id": "ziping-044",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases.json",
+        "label": "渊海子平",
+        "source_type": "classical_text"
+      },
+      "chart": {
+        "pillars": [
+          "庚申",
+          "戊子",
+          "庚辰",
+          "丙戌"
+        ],
+        "sex": null,
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "ziping",
+      "claims": [
+        {
+          "topic": "从杀格",
+          "prediction_before_feedback": "一生员，从杀有制。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "classical_text",
+              "ref": "渊海子平"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "raw_record": {
+        "id": 44,
+        "来源": "渊海子平",
+        "类别": "从杀格",
+        "八字": "庚申 戊子 庚辰 丙戌",
+        "关键断语": "一生员，从杀有制。",
+        "结论": "武贵"
+      }
+    },
+    {
+      "id": "mangpai-001",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases_mangpai.json",
+        "label": "实战汇编例1",
+        "source_type": "modern_text"
+      },
+      "chart": {
+        "pillars": [
+          "庚戌",
+          "甲申",
+          "丁丑",
+          "癸卯"
+        ],
+        "sex": "男",
+        "dayun_raw": "乙酉 丙戌 丁亥 戊子 己丑 庚寅 辛卯 壬辰 (5岁起)",
+        "xunkong_raw": "申酉空"
+      },
+      "method": "mangpai",
+      "claims": [
+        {
+          "topic": "财库婚姻/母亲病",
+          "prediction_before_feedback": "老婆属牛(丑为财库,与戌相刑,又在婚姻宫)。学历不高,大专。兄弟姐妹二到三个。母亲身体不好,有骨病(甲木正印为母,被庚冲,自坐截脚,实际是风湿性关节炎很严重)。是从商老板,有自己企业但属国企,为人大方,国企一把手有实权掌财权。坐下财库必是富贵八字。常年在外奔波。35岁开始好运开始掌权,35-55仕途不错。婚不好但离不了,在外有情人。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [
+            "丑戌刑动婚姻宫+财库=妻有象、婚反复",
+            "印被冲坐截脚=母病",
+            "坐下财库=掌财权富贵。"
+          ],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "case_derived",
+              "ref": "实战汇编例1"
+            }
+          ],
+          "confidence": "low"
+        }
+      ],
+      "raw_record": {
+        "id": 1,
+        "来源": "实战汇编例1",
+        "性别": "男",
+        "八字": "庚戌 甲申 丁丑 癸卯",
+        "空亡": "申酉空",
+        "日主": "丁火",
+        "类别": "财库婚姻/母亲病",
+        "大运": "乙酉 丙戌 丁亥 戊子 己丑 庚寅 辛卯 壬辰 (5岁起)",
+        "关键断语": "老婆属牛(丑为财库,与戌相刑,又在婚姻宫)。学历不高,大专。兄弟姐妹二到三个。母亲身体不好,有骨病(甲木正印为母,被庚冲,自坐截脚,实际是风湿性关节炎很严重)。是从商老板,有自己企业但属国企,为人大方,国企一把手有实权掌财权。坐下财库必是富贵八字。常年在外奔波。35岁开始好运开始掌权,35-55仕途不错。婚不好但离不了,在外有情人。",
+        "盲派要点": "丑戌刑动婚姻宫+财库=妻有象、婚反复;印被冲坐截脚=母病;坐下财库=掌财权富贵。",
+        "结论": "富贵命,婚有瑕疵"
+      }
+    },
+    {
+      "id": "mangpai-002",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases_mangpai.json",
+        "label": "实战汇编例6",
+        "source_type": "modern_text"
+      },
+      "chart": {
+        "pillars": [
+          "癸亥",
+          "庚申",
+          "壬申",
+          "丙午"
+        ],
+        "sex": "男",
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "mangpai",
+      "claims": [
+        {
+          "topic": "禄制财/远走求财",
+          "prediction_before_feedback": "兄弟姐妹两个,排行老大。学历中上等,专科之类。皮肤不好患皮肤病,呼吸系统不好,眼睛近视,有头晕之症。禄制财做功,求财辛苦,走动多,远走他乡求财打工。生在农村得祖荫,祖上贫困。母亲身体不好,有骨病(关节炎或骨增生)。",
+          "feedback_after_prediction": [
+            "独子老大,后面流产过一个",
+            "本科,不正当途径进去",
+            "都对",
+            "家在辽宁,今年到深圳",
+            "母亲手术过好几次"
+          ],
+          "feedback_status": "reported_match",
+          "triggers": [
+            "申金建禄制午火之财,禄制财做功=靠自己劳动求财、奔波远行",
+            "印星受制=母病。"
+          ],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "case_derived",
+              "ref": "实战汇编例6"
+            }
+          ],
+          "confidence": "low"
+        }
+      ],
+      "raw_record": {
+        "id": 2,
+        "来源": "实战汇编例6",
+        "性别": "男",
+        "八字": "癸亥 庚申 壬申 丙午",
+        "日主": "壬水",
+        "类别": "禄制财/远走求财",
+        "关键断语": "兄弟姐妹两个,排行老大(反馈:独子老大,后面流产过一个)。学历中上等,专科之类(反馈:本科,不正当途径进去)。皮肤不好患皮肤病,呼吸系统不好,眼睛近视,有头晕之症(反馈:都对)。禄制财做功,求财辛苦,走动多,远走他乡求财打工(反馈:家在辽宁,今年到深圳)。生在农村得祖荫,祖上贫困。母亲身体不好,有骨病(关节炎或骨增生)(反馈:母亲手术过好几次)。",
+        "盲派要点": "申金建禄制午火之财,禄制财做功=靠自己劳动求财、奔波远行;印星受制=母病。",
+        "结论": "靠劳动奔波求财命,母有骨病"
+      }
+    },
+    {
+      "id": "mangpai-003",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases_mangpai.json",
+        "label": "实战汇编例7",
+        "source_type": "modern_text"
+      },
+      "chart": {
+        "pillars": [
+          "壬子",
+          "丙午",
+          "丙子",
+          "丙申"
+        ],
+        "sex": "男",
+        "dayun_raw": "丁未 戊申 己酉 庚戌 辛亥 壬子 癸丑 甲寅 (8岁起,始于1980)",
+        "xunkong_raw": null
+      },
+      "method": "mangpai",
+      "claims": [
+        {
+          "topic": "兄弟姐妹/火灾/婚应期",
+          "prediction_before_feedback": "兄弟姐妹六个左右,排行老五,学历不高中小学。6岁发生一次火灾,有惊无险没伤到自己只伤父母。结婚早,18岁动婚,19岁冬后结婚,婚后与妻感情一般。2000年有破财与人有反目。",
+          "feedback_after_prediction": [
+            "原本六人,一哥三岁夭折,排行五,小学未毕业",
+            "6岁困在窑洞,母亲冲进火中抱出,脸上受伤",
+            "18岁介绍,19岁腊月结婚",
+            "与人合伙投资汽车修理厂赔了,弄得不和"
+          ],
+          "feedback_status": "reported_match",
+          "triggers": [
+            "午子冲多=兄弟姐妹多但损",
+            "6岁火灾=岁运火旺冲合",
+            "18岁动婚=桃花/合动婚姻宫应期",
+            "2000庚辰年冲财库破财。"
+          ],
+          "event_years": [
+            "2000"
+          ],
+          "evidence": [
+            {
+              "type": "case_derived",
+              "ref": "实战汇编例7"
+            }
+          ],
+          "confidence": "low"
+        }
+      ],
+      "raw_record": {
+        "id": 3,
+        "来源": "实战汇编例7",
+        "性别": "男",
+        "八字": "壬子 丙午 丙子 丙申",
+        "日主": "丙火",
+        "类别": "兄弟姐妹/火灾/婚应期",
+        "大运": "丁未 戊申 己酉 庚戌 辛亥 壬子 癸丑 甲寅 (8岁起,始于1980)",
+        "关键断语": "兄弟姐妹六个左右,排行老五,学历不高中小学(反馈:原本六人,一哥三岁夭折,排行五,小学未毕业)。6岁发生一次火灾,有惊无险没伤到自己只伤父母(反馈:6岁困在窑洞,母亲冲进火中抱出,脸上受伤)。结婚早,18岁动婚,19岁冬后结婚,婚后与妻感情一般(反馈:18岁介绍,19岁腊月结婚)。2000年有破财与人有反目(反馈:与人合伙投资汽车修理厂赔了,弄得不和)。",
+        "盲派要点": "午子冲多=兄弟姐妹多但损;6岁火灾=岁运火旺冲合;18岁动婚=桃花/合动婚姻宫应期;2000庚辰年冲财库破财。",
+        "结论": "兄弟多、婚早、2000破财"
+      }
+    },
+    {
+      "id": "mangpai-004",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases_mangpai.json",
+        "label": "实战汇编例8",
+        "source_type": "modern_text"
+      },
+      "chart": {
+        "pillars": [
+          "壬子",
+          "癸丑",
+          "戊申",
+          "壬戌"
+        ],
+        "sex": "女",
+        "dayun_raw": "壬子 辛亥 庚戌 己酉 戊申 丁未 丙午 乙巳 (2岁起,始于1975)",
+        "xunkong_raw": "寅卯空"
+      },
+      "method": "mangpai",
+      "claims": [
+        {
+          "topic": "送养/养父亡/婚应期/命理",
+          "prediction_before_feedback": "兄弟姐妹五至七个,最小,出生后给了别人。养父死得早,辛亥运辛未年(1991)死。结婚早,22岁前亥运结婚,看是92年19岁上结婚,婚后夫妻感情融洽。头胎女孩,93年20岁生,属鸡。命中有两个孩子,第二胎儿子,94年生属狗。将来有钱命,05年转好运,32岁前做什么都不成,32岁后财越来越好事业越顺。理发技术十几岁学会。",
+          "feedback_after_prediction": [
+            "姐妹七个,最小,生下来给养父养母",
+            "对,91年死时18岁",
+            "对",
+            "对",
+            "对,一儿一女",
+            "对,开理发店"
+          ],
+          "feedback_status": "reported_match",
+          "triggers": [
+            "年月比劫多透=兄弟姐妹多",
+            "日主被泄+印星受制=送养",
+            "亥运合动=婚应期",
+            "05年转好运=大运更替。"
+          ],
+          "event_years": [
+            "1991"
+          ],
+          "evidence": [
+            {
+              "type": "case_derived",
+              "ref": "实战汇编例8"
+            }
+          ],
+          "confidence": "low"
+        }
+      ],
+      "raw_record": {
+        "id": 4,
+        "来源": "实战汇编例8",
+        "性别": "女",
+        "八字": "壬子 癸丑 戊申 壬戌",
+        "空亡": "寅卯空",
+        "日主": "戊土",
+        "类别": "送养/养父亡/婚应期/命理",
+        "大运": "壬子 辛亥 庚戌 己酉 戊申 丁未 丙午 乙巳 (2岁起,始于1975)",
+        "关键断语": "兄弟姐妹五至七个,最小,出生后给了别人(反馈:姐妹七个,最小,生下来给养父养母)。养父死得早,辛亥运辛未年(1991)死(反馈:对,91年死时18岁)。结婚早,22岁前亥运结婚,看是92年19岁上结婚,婚后夫妻感情融洽(反馈:对)。头胎女孩,93年20岁生,属鸡(反馈:对)。命中有两个孩子,第二胎儿子,94年生属狗(反馈:对,一儿一女)。将来有钱命,05年转好运,32岁前做什么都不成,32岁后财越来越好事业越顺(反馈:对,开理发店)。理发技术十几岁学会。",
+        "盲派要点": "年月比劫多透=兄弟姐妹多;日主被泄+印星受制=送养;亥运合动=婚应期;05年转好运=大运更替。",
+        "结论": "送养命,中年后发,开理发店"
+      }
+    },
+    {
+      "id": "mangpai-005",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases_mangpai.json",
+        "label": "实战汇编例9",
+        "source_type": "modern_text"
+      },
+      "chart": {
+        "pillars": [
+          "癸丑",
+          "甲寅",
+          "庚辰",
+          "己卯"
+        ],
+        "sex": "男",
+        "dayun_raw": "癸丑 壬子 辛亥 庚戌 己酉 戊申 丁未 丙午 (3岁起,始于1976)",
+        "xunkong_raw": null
+      },
+      "method": "mangpai",
+      "claims": [
+        {
+          "topic": "晚婚/工作/升职",
+          "prediction_before_feedback": "兄弟姐妹两个,排行老二,上边有一个姐姐。学历较高,本科。父亲身体不好,有胃病。婚姻不顺,晚婚,庚戌运06年动婚姻。丁亥流年走正官运,合动子息宫,原本生女,因卯木被穿偏了,应生儿子。目前单位有点权力,做技术性又有管理性的工作。工作单位属重型工业企业,有自然资源之象。05年有升职之喜但工作不顺。",
+          "feedback_after_prediction": [
+            "对",
+            "对",
+            "对",
+            "对",
+            "质量检查站站长",
+            "对,钢铁企业",
+            "乙酉年小升职,干站长,有人背后拆台"
+          ],
+          "feedback_status": "reported_match",
+          "triggers": [
+            "庚金坐辰库,甲寅财杀贴身为病",
+            "晚婚=婚姻宫合动晚",
+            "06年庚戌运合动卯官=动婚应期。"
+          ],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "case_derived",
+              "ref": "实战汇编例9"
+            }
+          ],
+          "confidence": "low"
+        }
+      ],
+      "raw_record": {
+        "id": 5,
+        "来源": "实战汇编例9",
+        "性别": "男",
+        "八字": "癸丑 甲寅 庚辰 己卯",
+        "日主": "庚金",
+        "类别": "晚婚/工作/升职",
+        "大运": "癸丑 壬子 辛亥 庚戌 己酉 戊申 丁未 丙午 (3岁起,始于1976)",
+        "关键断语": "兄弟姐妹两个,排行老二,上边有一个姐姐(反馈:对)。学历较高,本科(反馈:对)。父亲身体不好,有胃病(反馈:对)。婚姻不顺,晚婚,庚戌运06年动婚姻(反馈:对)。丁亥流年走正官运,合动子息宫,原本生女,因卯木被穿偏了,应生儿子。目前单位有点权力,做技术性又有管理性的工作(反馈:质量检查站站长)。工作单位属重型工业企业,有自然资源之象(反馈:对,钢铁企业)。05年有升职之喜但工作不顺(反馈:乙酉年小升职,干站长,有人背后拆台)。",
+        "盲派要点": "庚金坐辰库,甲寅财杀贴身为病;晚婚=婚姻宫合动晚;06年庚戌运合动卯官=动婚应期。",
+        "结论": "钢铁企业技术管理岗,晚婚"
+      }
+    },
+    {
+      "id": "mangpai-006",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases_mangpai.json",
+        "label": "盲派初级命理学·化用结构",
+        "source_type": "modern_text"
+      },
+      "chart": {
+        "pillars": [
+          "壬寅",
+          "丙午",
+          "戊寅",
+          "乙卯"
+        ],
+        "sex": "男",
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "mangpai",
+      "claims": [
+        {
+          "topic": "化用做功/官",
+          "prediction_before_feedback": "戊生夏月不是很贵,贵在杀上有印。杀旺,贵在月柱丙午泄官杀生身,印化杀为我所用,所以是当官的命。时上正官透出贴克日主,是化不了的病,行己酉运卯酉冲制了卯官,酉运开始升官;行庚戌运乙庚合、卯戌合把官制掉又升官;行辛亥运丙辛合亥卯会旺正官,此运不当官了。此人是正处级干部。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [
+            "化用结构做功:官杀重,印化官杀生身,为当官的命",
+            "化不了的官是病,被合制掉则升官。"
+          ],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "case_derived",
+              "ref": "盲派初级命理学·化用结构"
+            }
+          ],
+          "confidence": "low"
+        }
+      ],
+      "raw_record": {
+        "id": 6,
+        "来源": "盲派初级命理学·化用结构",
+        "性别": "男",
+        "八字": "壬寅 丙午 戊寅 乙卯",
+        "日主": "戊土",
+        "类别": "化用做功/官",
+        "关键断语": "戊生夏月不是很贵,贵在杀上有印。杀旺,贵在月柱丙午泄官杀生身,印化杀为我所用,所以是当官的命。时上正官透出贴克日主,是化不了的病,行己酉运卯酉冲制了卯官,酉运开始升官;行庚戌运乙庚合、卯戌合把官制掉又升官;行辛亥运丙辛合亥卯会旺正官,此运不当官了。此人是正处级干部。",
+        "盲派要点": "化用结构做功:官杀重,印化官杀生身,为当官的命;化不了的官是病,被合制掉则升官。",
+        "结论": "正处级干部"
+      }
+    },
+    {
+      "id": "mangpai-007",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases_mangpai.json",
+        "label": "盲派初级命理学·合用结构(清雍正)",
+        "source_type": "modern_text"
+      },
+      "chart": {
+        "pillars": [
+          "戊午",
+          "甲子",
+          "丁酉",
+          "壬寅"
+        ],
+        "sex": "男",
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "mangpai",
+      "claims": [
+        {
+          "topic": "化杀/贵命",
+          "prediction_before_feedback": "杀有原神来生,时上又见壬水,丁壬合杀,杀旺。壬寅带象,丁壬合正官合正印,寅可换象成甲,甲可生丁,真正起作用的是甲木和寅木,印星化旺官杀生身。子水生甲木,壬又生寅,做功比较好。所以此命贵。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [
+            "杀印相生、化用做功,带象换象,印星传自月令,化尽旺官杀,大贵。"
+          ],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "case_derived",
+              "ref": "盲派初级命理学·合用结构(清雍正)"
+            }
+          ],
+          "confidence": "low"
+        }
+      ],
+      "raw_record": {
+        "id": 7,
+        "来源": "盲派初级命理学·合用结构(清雍正)",
+        "性别": "男",
+        "八字": "戊午 甲子 丁酉 壬寅",
+        "日主": "丁火",
+        "类别": "化杀/贵命",
+        "关键断语": "杀有原神来生,时上又见壬水,丁壬合杀,杀旺。壬寅带象,丁壬合正官合正印,寅可换象成甲,甲可生丁,真正起作用的是甲木和寅木,印星化旺官杀生身。子水生甲木,壬又生寅,做功比较好。所以此命贵。",
+        "盲派要点": "杀印相生、化用做功,带象换象,印星传自月令,化尽旺官杀,大贵。",
+        "结论": "大贵之命(清雍正帝)"
+      }
+    },
+    {
+      "id": "mangpai-008",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases_mangpai.json",
+        "label": "盲派初级命理学·生用泄用结构(刘晓庆)",
+        "source_type": "modern_text"
+      },
+      "chart": {
+        "pillars": [
+          "乙未",
+          "丙戌",
+          "甲子",
+          "乙亥"
+        ],
+        "sex": "女",
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "mangpai",
+      "claims": [
+        {
+          "topic": "活木/内生财/大富",
+          "prediction_before_feedback": "甲乙见水与根为活木,活木不制水。甲时上见亥为活木,年为燥土水土相当。丙坐戌是旺火,甲见火为开花,首先长得漂亮,活木火要用,丙又生了财,为内生财,大富命。丙火又有演艺表演的意思。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [
+            "活木用火,丙火生财,内生财格,演艺大富。"
+          ],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "case_derived",
+              "ref": "盲派初级命理学·生用泄用结构(刘晓庆)"
+            }
+          ],
+          "confidence": "low"
+        }
+      ],
+      "raw_record": {
+        "id": 8,
+        "来源": "盲派初级命理学·生用泄用结构(刘晓庆)",
+        "性别": "女",
+        "八字": "乙未 丙戌 甲子 乙亥",
+        "日主": "甲木",
+        "类别": "活木/内生财/大富",
+        "关键断语": "甲乙见水与根为活木,活木不制水。甲时上见亥为活木,年为燥土水土相当。丙坐戌是旺火,甲见火为开花,首先长得漂亮,活木火要用,丙又生了财,为内生财,大富命。丙火又有演艺表演的意思。",
+        "盲派要点": "活木用火,丙火生财,内生财格,演艺大富。",
+        "结论": "大富之命(刘晓庆,演艺)"
+      }
+    },
+    {
+      "id": "mangpai-009",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases_mangpai.json",
+        "label": "盲派初级命理学·贼神捕神",
+        "source_type": "modern_text"
+      },
+      "chart": {
+        "pillars": [
+          "癸巳",
+          "丁巳",
+          "甲戌",
+          "己巳"
+        ],
+        "sex": "男",
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "mangpai",
+      "claims": [
+        {
+          "topic": "贼神捕神/官",
+          "prediction_before_feedback": "火与燥土成势要制金水,癸水成贼神,喜大运行金水运,行癸丑与壬申运升地委副书记。食伤制印的结构,印是权力,印被制了,制了就要得到。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [
+            "主位体强制宾位弱用,贼神出现时被擒,行贼神运升官。"
+          ],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "case_derived",
+              "ref": "盲派初级命理学·贼神捕神"
+            }
+          ],
+          "confidence": "low"
+        }
+      ],
+      "raw_record": {
+        "id": 9,
+        "来源": "盲派初级命理学·贼神捕神",
+        "性别": "男",
+        "八字": "癸巳 丁巳 甲戌 己巳",
+        "日主": "甲木",
+        "类别": "贼神捕神/官",
+        "关键断语": "火与燥土成势要制金水,癸水成贼神,喜大运行金水运,行癸丑与壬申运升地委副书记。食伤制印的结构,印是权力,印被制了,制了就要得到。",
+        "盲派要点": "主位体强制宾位弱用,贼神出现时被擒,行贼神运升官。",
+        "结论": "地委副书记"
+      }
+    },
+    {
+      "id": "mangpai-010",
+      "schema_version": "1.0.0",
+      "source": {
+        "dataset": "cases_mangpai.json",
+        "label": "盲派初级命理学·合财",
+        "source_type": "modern_text"
+      },
+      "chart": {
+        "pillars": [
+          "庚子",
+          "丙戌",
+          "壬申",
+          "丁未"
+        ],
+        "sex": "男",
+        "dayun_raw": null,
+        "xunkong_raw": null
+      },
+      "method": "mangpai",
+      "claims": [
+        {
+          "topic": "合财/身旺财旺",
+          "prediction_before_feedback": "壬坐申长生,年上又见庚子,有强根有帮扶身不弱;财也不弱,坐强根又有丙戌。身旺财旺,日主合财可发大财。此人从事房地产开发,发财数千万元。行壬辰运发的,壬为自己,辰冲了财库。",
+          "feedback_after_prediction": [],
+          "feedback_status": "no_feedback",
+          "triggers": [
+            "身旺财旺合财=发大财",
+            "财库逢冲则发。"
+          ],
+          "event_years": [],
+          "evidence": [
+            {
+              "type": "case_derived",
+              "ref": "盲派初级命理学·合财"
+            }
+          ],
+          "confidence": "low"
+        }
+      ],
+      "raw_record": {
+        "id": 10,
+        "来源": "盲派初级命理学·合财",
+        "性别": "男",
+        "八字": "庚子 丙戌 壬申 丁未",
+        "日主": "壬水",
+        "类别": "合财/身旺财旺",
+        "关键断语": "壬坐申长生,年上又见庚子,有强根有帮扶身不弱;财也不弱,坐强根又有丙戌。身旺财旺,日主合财可发大财。此人从事房地产开发,发财数千万元。行壬辰运发的,壬为自己,辰冲了财库。",
+        "盲派要点": "身旺财旺合财=发大财;财库逢冲则发。",
+        "结论": "房地产大富(数千万元)"
+      }
+    }
+  ]
+}

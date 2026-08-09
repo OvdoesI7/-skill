@@ -4,7 +4,7 @@ description: >
   四柱八字命理分析与传统文化命理推演，支持子平格局法、真宗子平和盲派读象，
   包括排盘、旺衰、格局、用神、六亲、婚姻、财运、事业、大运和流年分析。
   Use when the user asks about 八字、四柱、命理、算命、排盘、命盘、运势、流年、
-  大运、Bazi、birth chart or fortune telling.
+  大运、网页命盘、HTML报告、人生K线、Bazi、birth chart or fortune telling.
 ---
 
 # 八字命理分析 Skill（子平格局法 · 真宗子平 · 盲派读象）
@@ -28,6 +28,11 @@ description: >
 
 所有结论必须能在本知识库内找到依据；找不到就明确标注"**依据缺失，仅供参考**"，绝不凭空编造、不靠网络知识补漏。
 
+结论的流派、证据、置信度和案例反馈隔离统一遵循 `knowledge/protocol.json`。
+案例优先通过 `database/cases_normalized.json` 检索，但原始案例始终以
+`database/cases.json`、`database/cases_mangpai.json` 为准；不得把
+`feedback_after_prediction` 当作事前预测依据。
+
 ## 用途边界（不改变直断风格）
 
 **保留疾病、死亡、灾祸、牢狱、婚姻、财运和应期等传统命理直断，包括未成年人案例。**不得把直断改成泛泛的心理安慰。以下仅两条硬性禁区：
@@ -38,6 +43,77 @@ description: >
 用户反馈只作案例记录，不反向修改已经给出的断语，不把应验次数宣传为系统准确率。完整分析末尾统一附一句，不逐条打断：
 
 > 以上为传统命理推演，属文化解读范畴，不构成医学、法律或财务建议，不代表对未来的确定性预测。
+
+## 网页报告
+
+**默认每次批命都生成一份可断网打开的单文件 HTML 网页报告。**完整命盘分析完成后，
+调用 `scripts/generate_report.py` 生成；仅回答规则、知识库或架构问题时不生成。
+用户明确说"不用网页/只看文字"时才跳过。
+
+- 无现成分析 JSON 时，用 `--analysis-json` 传入本次已给出的完整 v2/v2.1 分析；
+  未做完整批命时，直接用排盘参数生成基础报告（含命盘、大运流年、K 线）
+- 输出到 `reports/<日期>.html`，生成后把文件路径明确告诉用户
+- 生成网页属于批命流程的收尾动作，不是额外请求；用户没提网页也要默认做
+- 报告模板和字段说明见 `references/web-report.md`；不要重复实现排盘逻辑，
+  不要引入 CDN 或联网数据。
+
+- 先完成本文件规定的全部批命，再将已经给出的结论写入兼容 v2.1 的分析 JSON；不得为了填网页另造断语
+- 每条结论必须带 `method/confidence/evidence`；有依据时再补 `title/why/age_windows/focus/mechanism/citations`，本地短引文不得超过契约限额
+- 子平、真宗子平、盲派结论分别标注，冲突并列展示；预测与反馈分离，调用前按 `knowledge/report_contract.json` 校验
+- AI 只能提交有依据的定性结构事实，禁止填写财富、事业、感情、健康或综合走势图数值
+- 生成器按固定规则计算四维“领域关系活跃度”；上升下降不表示人生好坏、收益或疾病概率
+- 完整命盘默认逐段检查 S01-S09；有命局与岁运证据才写阶段 verdict/events，证据不足时不补断语，由网页显示“通用阶段核对框架 · 非本命断语”
+- 完整分析后生成可复制的引导问题；本地案例只作匿名 `case_derived` 选题，不得成为断语、置信度或走势图输入
+- 单点查询、常问问题、规则解释和单一事实核对不启动 v2 完整报告流程
+- 报告末尾必须保留统一免责声明；生成的报告只包含用户提供的命盘和本地知识库内容
+
+## 案例积累（反馈提问表）
+
+做完批命后，如用户希望做案例积累，用 `scripts/generate_case_intake.py` 把本次
+分析导出为一份**可填写提问表**（独立文件，可离线填写/打印/发给客户）：
+结构由 `knowledge/case_intake_template.json` 定义，断语只取自本次已给出的结论。
+支持 Markdown 与网页两种格式：
+
+```bash
+# Markdown 版（默认）：可打印/离线填写
+py scripts/generate_case_intake.py --analysis-json reports/analysis_<date>.json \
+  --mode full --output intake/<date>-full.md    # 完整版
+py scripts/generate_case_intake.py --analysis-json reports/analysis_<date>.json \
+  --mode compact --output intake/<date>-compact.md   # 精简版
+# 网页版（可保存、浏览器点击勾选填写；--format 按 --output 后缀 .html 自动判断，
+# 也可显式指定）：客户点「复制填写结果」粘贴回传，或「下载 .md」保存
+py scripts/generate_case_intake.py --analysis-json reports/analysis_<date>.json \
+  --mode full --output intake/<date>-full.html
+py scripts/generate_case_intake.py --analysis-json reports/analysis_<date>.json \
+  --mode compact --format html --output intake/<date>-compact.html
+# 没有完整分析、只排过盘时：只出中性核对骨架，不带断语
+py scripts/generate_case_intake.py --datetime 1990-05-15T14:30:00 --sex 男 \
+  --longitude 116.4 --mode compact --output intake/<date>-raw.md
+```
+
+网页版是离线单文件（`assets/intake_template.html` 注入 JSON，无 CDN/无网络请求），
+出生资料可编辑预填、逐条反馈 + 是/否/不确定 勾选、自动保存到 localStorage、导出结果
+与 Markdown 版**同格式**，`archive_case_intake.py --filled-md` 零改动直接解析。
+
+- **完整版**：出生资料核对 + A/B/C/D 全部 26 个验证钩子逐条反馈 + 九阶段大事核对
+  + 开放式反馈；**精简版**：出生资料 + 精选秒验/回忆/性格钩子 + 常问问题(选答)
+  + 阶段大事要点 + 开放式反馈
+- 提问表只渲染**已给出结论**或中性问题，绝不泄露 X/XXXX 断语模板占位；C档未来应期
+  机械组合“应期窗口+证伪点”，可先留空、到点后回填
+- 客户填好后**原样发回**：先跑 `--filled-md` 做 DRAFT 解析，再由 skill 复核整理为
+  单例结构化 record（`intake/<date>.record.json`），最后归档：
+
+```bash
+py scripts/archive_case_intake.py --filled-md intake/<date>-full.md   # 只解析打印 DRAFT
+py scripts/archive_case_intake.py --record intake/<date>.record.json  # 校验并归档
+```
+
+- 归档目标是**独立数据集** `database/cases_user.json`，不影响既有 44+10 案例库与
+  `cases_normalized.json` 的 count 不变式；每条须过 `protocol.json` case_contract、
+  词汇表、id 唯一性与 `audit_release.SENSITIVE` 扫描
+- 归档铁律与批命一致：不上网、反馈只作案例记录绝不写入 `prediction_before_feedback`
+  也不反向改写断语、不把应验次数宣传为准确率；归档文本不出现真实姓名/手机号/证件号
+  （用“命主/命主父亲”等匿名表述）
 
 ---
 
@@ -74,7 +150,7 @@ description: >
 - **日柱**：查万年历或用推算法，注意夜子时归属
 - **时柱**：五鼠遁（"甲己还加甲，乙庚丙作初，丙辛从戊起，丁壬庚子居，戊癸何方发，壬子是真途"）+ 时辰对照表
 - **早晚子时**：23:00 前按当日日柱；23:00-24:00（夜子时）按**次日**日柱计算时柱
-- **真太阳时**：出生地经度与时区标准时间有偏差，出生时刻在整点/节气临界时，提醒用户可能存在真太阳时影响
+- **真太阳时**：当前约定为年柱、月柱和大运边界按当地民用时，日柱、时柱可按出生地经度校正后的真太阳时；出生时刻在整点/节气临界时，若两种时钟跨越节气边界，必须明确提示并请用户复核流派口径
 
 ### 边界情况处理
 | 情况 | 处理 |
@@ -97,12 +173,20 @@ description: >
 
 ### 每次分析的固定流程
 
-**阶段一：小细节验证（先别急着说大事）**
-1. 断外貌特征（脸型、肤色、体型 —— 照镜子就能验证）
-2. 断家庭环境（父母谁说了算、家境水平 —— 问父母就能验证）
-3. 断性格习惯（对方自己心里清楚）
-4. 断过往关键年份的具体事件（对方回忆就能验证）
-5. 每断一个 → **等待确认** → 确认越多越准 → 再往大方向展开
+**阶段一：清单核对（默认优先，每次批命必做）**
+先加载 `knowledge/verification_hooks.json` 四档清单，按档位逐项断、逐项核对，**核对完成前不得跳入大方向**：
+1. **A档 秒验·硬事实**（必断≥3项）：兄弟姐妹个数/排行、父母谁说了算、家境、离祖搬迁、破相、视力、学历档位等 —— 照镜子/问父母当场核对
+2. **B档 回忆·验往事**（标3-5个关键往年）：升学考试结果、成绩起伏、搬家换校、家庭破财、伤病、父母变故、童年惊险 —— 按真实大运落到具体年份，对方回忆核对
+3. 每断一项 → **停下等待确认** → 核对结果写回该 claim 的 `feedback_status`（`reported_match` / `reported_mismatch` / `unresolved`），作为分支校准信号
+4. **C档 未来·可证伪应期**（信任建立后再出）：换大运年份、婚龄±2、头胎性别、发/破财年、离家年、健康应期 —— 每条先声明「应期窗口+证伪点」，只写入 `prediction_before_feedback`，不得以事后信息倒改
+5. **D档 性格·自查**：穿插或最后一次性核对（外憨内精明/主见强/花钱手松/要面子/心里藏事等）
+6. 反馈只用于选择待复核分支，**绝不事后改写已给出的断语**；确认项数量不自动提高后续置信度，反馈不能证明预测准确率，也不得把应验次数宣传为系统准确率
+
+**阶段一·大事表填列（逐年龄段模板，默认展开）**
+- 加载 `knowledge/life_stages.json`，按 9 个年龄段逐段填列该命主的大事：每段先看限运宫位（年柱1-15 / 月柱16-30 / 日柱31-46 / 时柱47-65）与大运干支，再对照该段 `event_types` 判断哪几项「成大事」、哪几项只是小波折
+- **过去的段**（≤当前年龄）→ 逐条落到具体年份，与 B档回忆核对合并；对不上的记 `unresolved`，不硬圆
+- **未来的段**（>当前年龄）→ 按 C档规则先声明「应期窗口+证伪点」再断，只写入 `prediction_before_feedback`
+- 每段断语模板里的 `XXXX` 一律换成真实年份，不得留占位符；寿元类只给健康提醒，绝不明断死年
 
 **阶段二：大方向判断（验证通过之后）**
 6. 命格总评
@@ -113,10 +197,18 @@ description: >
 
 **阶段三：趋吉避凶建议**
 
+**阶段四：生成网页报告（默认收尾，必做）**
+
+- 完整批命全部输出后，把结论写入 `reports/analysis_<日期>.json`（v2/v2.1 契约），
+  再调用 `scripts/generate_report.py --analysis-json reports/analysis_<日期>.json` 生成网页
+- 生成后把 `reports/<日期>.html` 的路径明确告诉用户；用户只说"批八字"也要默认生成，
+  只有用户明确说"不用网页/只要文字"才跳过
+- 网页报告生成规则见「网页报告」一节
+
 **贯穿全程：历史事件校准（每次分析必做）**
 - 分析展开前后，基于排盘提出 **3-5 个该人已经发生的**关键事件时间段让用户验证（如"X岁/XXXX年应有XX方面的变化，是否准确？"）
-- 根据反馈微调对格局与用神的理解，再展开大方向
-- 用户确认的年份越多，后续断语的确定性越高；对不上的就调整，不硬圆
+- 根据反馈选择需要复核的格局/用神分支，再展开大方向；不得把确认次数换算成概率或准确率
+- 对不上的明确记录为不确定或依据不足，不硬圆，不用事后信息制造必然性
 
 ---
 
@@ -260,6 +352,7 @@ description: >
 - 墓库：冲为库活，不冲不刑是墓死；墓=得到/控制/管理
 
 ## 盲派读象小细节验证库
+- 盲派路径断细事同样**先走阶段一清单核对**（`knowledge/verification_hooks.json`），以下为本库对应的依据要点，与清单同源：
 - 兄弟姐妹个数：比劫多寡+月柱比劫
 - 父母死活：印星（母）/偏财（父）受不受制、入不入墓
 - 婚姻应期：财官与日支被合冲的岁运
@@ -291,6 +384,8 @@ description: >
 | `knowledge/taiyuan_minggong.json` | 胎元/命宫算法+十二宫断语 | 补充分析 |
 | `knowledge/mangpai.json` | 盲派理法体系：三大法则/宾主/体用/做功/功神废神/贼神捕神/宫位 | 盲派路径 |
 | `knowledge/mangpai_duanyu.json` | 盲派断语库：十神情感类象/婚姻组合/墓库规则/做功断语 | 盲派路径读象 |
+| `knowledge/verification_hooks.json` | 四档验证钩子清单（A秒验/B回忆/C未来应期/D性格自查）+ 15项常问问题索引 | **阶段一默认核对清单**，每条含断语话术/依据映射/验证方式/置信度 |
+| `knowledge/life_stages.json` | 人生大事表模板：9年龄段大事类型+限运宫位+断语模板+hook_ref | **阶段一·大事表填列**（过去的段回忆核对/未来的段应期声明） |
 | `knowledge/核心教材_子平八字轻松入门_全文.txt` | 2677行完整教材原文 | 深度查询（子平） |
 | `knowledge/语料_真宗子平格局法论述.txt` | 真宗子平术全文（格局论/36例） | 深度查询（格局） |
 | `knowledge/语料_盲派初级命理学.txt` | 盲派体系教材（做功/干支详解/应期） | 深度查询（盲派） |

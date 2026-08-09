@@ -1,0 +1,141 @@
+{
+  "name": "人生大事表模板",
+  "description": "按年龄段的大事发生模板：每段列限运宫位、主旋律、典型大事类型（事件+命理依据+断语模板+hook_ref）。批命时对照命局结构（十神强弱/神煞/大运流年）逐段判断哪段『有事』哪段『平平』，把 XXXX 占位换成真实年份。",
+  "version": "1.0.0",
+  "usage": [
+    "大事表是模板不是判词：先看命局十神强弱、神煞、大运流年结构，判断哪些阶段会『出大事』、哪些阶段平平，再逐段填列。",
+    "过去的段 → 与 verification_hooks B档回忆核对合并使用；未来的段 → 与 C档应期衔接，先声明应期窗口+证伪点再断。",
+    "同一事件类型（伤病/破财/迁移）会在多个年龄段出现，用岁运引动区分哪一次『成大事』、哪一次只是小波折。",
+    "每段主看限运宫位（年柱1-15 / 月柱16-30 / 日柱31-46 / 时柱47-65），但大运干支引动优先于限运。",
+    "寿元类断语极谨慎：以健康提醒代替定死期，绝不明断死年。"
+  ],
+  "stages": [
+    {
+      "id": "S01",
+      "age_range": "0-6岁",
+      "stage": "幼年",
+      "limit_pillar": "年柱",
+      "theme": "家庭根基、健康、童年环境",
+      "event_types": [
+        {"event": "重病/大灾/破相", "watch": "年柱被冲刑、羊刃劫财见官杀、空亡临年柱", "hook_ref": "A06", "template": "X岁有过一场大病/意外，最凶在X月；身上留疤"},
+        {"event": "父母变故（离异/分居/一方常年不在）", "watch": "父母星（偏财父/正印母）入墓受制、年支逢冲", "hook_ref": "B06", "template": "X岁前后家里有变故，父母分开或一方不在身边"},
+        {"event": "搬家/环境变动", "watch": "年支驿马、印星逢冲", "hook_ref": "B03", "template": "X岁搬过家/换过环境"},
+        {"event": "兄弟姐妹增减", "watch": "比劫被刑冲、劫财岁运", "hook_ref": "A01", "template": "X岁家里多/少了一个孩子"}
+      ],
+      "note": "童限无大运，主要以年月柱结构看；凶事多验在年支被冲、父母星受制的命局。"
+    },
+    {
+      "id": "S02",
+      "age_range": "7-15岁",
+      "stage": "学业期",
+      "limit_pillar": "年柱后半+月柱前段",
+      "theme": "成绩、升学、性格成形",
+      "event_types": [
+        {"event": "成绩起伏", "watch": "印星/伤食岁运吉凶", "hook_ref": "B02", "template": "X年成绩好/差，X年突飞/滑坡"},
+        {"event": "关键考试（小升初）", "watch": "印星+伤食+官星岁运", "hook_ref": "B01", "template": "X年小升初/关键考，结果X"},
+        {"event": "搬家/转学", "watch": "驿马逢岁运引动、月柱逢冲", "hook_ref": "B03", "template": "X年转过学/搬过家"},
+        {"event": "离家寄宿", "watch": "驿马+印星远", "hook_ref": "A05", "template": "X岁开始住校/离开家"},
+        {"event": "伤病/童年惊险", "watch": "岁运刑冲+健康断语", "hook_ref": "B07", "template": "X年伤过/病过一场，或有一回惊险"}
+      ],
+      "note": "学业看印（记忆/学历）与伤食（才华/考试发挥）；伤官见官岁运成绩易乱。"
+    },
+    {
+      "id": "S03",
+      "age_range": "16-18岁",
+      "stage": "升学关口",
+      "limit_pillar": "月柱",
+      "theme": "中考/高考分流、学历定型、初次大离家",
+      "event_types": [
+        {"event": "中考/高考结果", "watch": "印星旺衰+伤食秀气+岁运合冲", "hook_ref": "A08", "template": "XXXX年高考/中考，结果X，学历到此定档"},
+        {"event": "初次离家", "watch": "驿马+大运引动", "hook_ref": "C05", "template": "X岁离家去外地读书/工作"},
+        {"event": "恋爱萌芽", "watch": "桃花/财官被引动", "hook_ref": "C02", "template": "X年有过朦胧情愫，但多半不成"},
+        {"event": "家运变化", "watch": "父母星岁运", "hook_ref": "B06", "template": "X年家里经济/父母有变"}
+      ],
+      "note": "此段决定学历档位，与 A08 学历钩子互相印证。"
+    },
+    {
+      "id": "S04",
+      "age_range": "19-25岁",
+      "stage": "大学/初入社会",
+      "limit_pillar": "月柱后段+日柱前段",
+      "theme": "独立、专业方向、恋爱、经济自立",
+      "event_types": [
+        {"event": "毕业/择业", "watch": "用神五行+官印岁运", "hook_ref": "B01", "template": "X年毕业，方向定在X（行业）"},
+        {"event": "恋爱", "watch": "桃花+财/官被引动", "hook_ref": "C02", "template": "X年有一段认真的感情"},
+        {"event": "离家/异地", "watch": "驿马", "hook_ref": "C05", "template": "X年去外地/留在外地不回"},
+        {"event": "经济独立/破财", "watch": "财星被冲克+劫财岁运", "hook_ref": "B04", "template": "X年开始自己赚钱/破过一笔财"}
+      ],
+      "note": "婚恋窗口前期；财运起步看财星是否得用。"
+    },
+    {
+      "id": "S05",
+      "age_range": "26-35岁",
+      "stage": "立业成家",
+      "limit_pillar": "日柱",
+      "theme": "事业定型、婚姻、置业、生育",
+      "event_types": [
+        {"event": "结婚", "watch": "财官+日支妻/夫宫被合冲岁运", "hook_ref": "C02", "template": "X岁（±2）结婚，机会年X/X"},
+        {"event": "事业定型", "watch": "官印/食伤做功方式", "hook_ref": "D01", "template": "X年工作定了型（技术/管理/经营）"},
+        {"event": "置业", "watch": "财库冲开+驿马", "hook_ref": "C04", "template": "X年买了房/搬进新房"},
+        {"event": "头胎", "watch": "时柱+食伤引动", "hook_ref": "C03", "template": "X年头胎（儿/女概率X）"},
+        {"event": "发/破财", "watch": "财星岁运+劫财夺财", "hook_ref": "C04", "template": "X年进了一笔财/破了一笔财"}
+      ],
+      "note": "此段是多数人『大事最密』的十年；婚龄应期即 C02。"
+    },
+    {
+      "id": "S06",
+      "age_range": "36-45岁",
+      "stage": "中年打拼",
+      "limit_pillar": "日柱后段+时柱前段",
+      "theme": "事业高峰、压力、健康隐忧、父母老去",
+      "event_types": [
+        {"event": "事业升迁/平台", "watch": "官杀+印星岁运", "hook_ref": "D01", "template": "X年升职/换平台/创业转折"},
+        {"event": "财运高峰或大破", "watch": "财库冲开/劫财夺财岁运", "hook_ref": "C04", "template": "X年财运转X（最旺/大破）"},
+        {"event": "父母病变", "watch": "印/偏财受制岁运", "hook_ref": "A04", "template": "X年父母那边有大病/变故"},
+        {"event": "健康首坎", "watch": "岁运刑冲+寿元信号", "hook_ref": "C06", "template": "X年身体出过一坎（部位X）"},
+        {"event": "迁移升级", "watch": "驿马+大运", "hook_ref": "A05", "template": "X年迁居/换了城市"}
+      ],
+      "note": "寿元大坎多在此段后段与下段；健康钩子 A04/A06 提前铺垫。"
+    },
+    {
+      "id": "S07",
+      "age_range": "46-55岁",
+      "stage": "收成转折",
+      "limit_pillar": "时柱",
+      "theme": "财富收获或转折、子女成年、角色转换",
+      "event_types": [
+        {"event": "财富收成/转折", "watch": "财库冲开+用神岁运", "hook_ref": "C04", "template": "X年财运大收获/投资转折"},
+        {"event": "子女升学/婚嫁", "watch": "时柱+食伤引动", "hook_ref": "C03", "template": "X年子女升学/成家"},
+        {"event": "健康/手术", "watch": "岁运刑冲+墓库", "hook_ref": "C06", "template": "X年动过手术/住过院"},
+        {"event": "事业换轨道", "watch": "官星退气+印星岁运", "hook_ref": "D01", "template": "X年事业退居二线/转行"}
+      ],
+      "note": "财库是否喜冲决定此段收成；墓库规则见 mangpai_duanyu.json。"
+    },
+    {
+      "id": "S08",
+      "age_range": "56-65岁",
+      "stage": "知命",
+      "limit_pillar": "时柱",
+      "theme": "收成、养老、健康管理、子孙",
+      "event_types": [
+        {"event": "健康大事", "watch": "寿元/墓库/伏吟", "hook_ref": "C06", "template": "X年健康大坎（部位X），宜提前体检养护"},
+        {"event": "子女成家", "watch": "时柱+食伤", "hook_ref": "C03", "template": "X年子女结婚"},
+        {"event": "财运回收", "watch": "财星得地岁运", "hook_ref": "C04", "template": "X年手里钱到顶/置产"},
+        {"event": "迁徙归乡", "watch": "驿马+时支", "hook_ref": "A05", "template": "X年搬去养老地/回老家"}
+      ],
+      "note": "此段健康为主，命局病重者须谨慎断言寿元。"
+    },
+    {
+      "id": "S09",
+      "age_range": "66+岁",
+      "stage": "晚年",
+      "limit_pillar": "时柱+年时呼应",
+      "theme": "安康、子孙、寿元",
+      "event_types": [
+        {"event": "寿元关口", "watch": "年时伏吟反吟+墓库", "hook_ref": "C06", "template": "X年有大关口（寿元应期），以健康提醒代替断死"},
+        {"event": "子孙大事", "watch": "时柱食伤", "hook_ref": "C03", "template": "X年添孙/子孙有成"}
+      ],
+      "note": "寿元断语极谨慎：以健康提醒代替定死期，绝不明断死年。"
+    }
+  ]
+}

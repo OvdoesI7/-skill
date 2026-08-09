@@ -12,8 +12,8 @@ REQUIRED = (
     "SKILL.md", "README.md", "LICENSE", ".gitignore", "agents/openai.yaml",
     "scripts/chart.py", "tests/test_chart.py", "tests/test_vectors.json",
 )
-PUBLIC_DIRS = ("agents", "scripts", "tests")
-PUBLIC_SUFFIXES = {".md", ".yaml", ".yml", ".py", ".json"}
+PUBLIC_DIRS = ("agents", "scripts", "tests", "assets", "references")
+PUBLIC_SUFFIXES = {".md", ".yaml", ".yml", ".py", ".json", ".html"}
 SENSITIVE = {
     "Windows personal path": re.compile(r"[A-Za-z]:\\Users\\[^\\\s]+", re.I),
     "Chinese mobile number": re.compile(r"(?<!\d)1[3-9]\d{9}(?!\d)"),

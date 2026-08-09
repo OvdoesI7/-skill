@@ -1,0 +1,280 @@
+{
+  "name": "验证钩子清单",
+  "description": "四档可验证断语清单（A秒验硬事实 / B回忆验往事 / C未来可证伪应期 / D性格自查）+ 常问问题索引。批命默认先按此清单逐项断、逐项核对，核对结果写回 protocol.json 的 feedback_status。",
+  "version": "1.0.0",
+  "tiers": {
+    "A": {
+      "name": "秒验·硬事实",
+      "verification": "照镜子/问父母/当场可查",
+      "rule": "最先断，每次批命必断≥3项，每项当场核对；核对通过再往下一项"
+    },
+    "B": {
+      "name": "回忆·验往事",
+      "verification": "对方回忆过往年份即可验证",
+      "rule": "排盘后按岁运标出3-5个关键往年，逐项核对；对不上的记 unresolved，不硬圆"
+    },
+    "C": {
+      "name": "未来·可证伪应期",
+      "verification": "应期窗口+证伪点，记入预测待后续核验",
+      "rule": "信任建立后给出，先声明验证点再断；只写入 prediction_before_feedback，不得以事后信息倒改"
+    },
+    "D": {
+      "name": "性格·自查",
+      "verification": "对方自评",
+      "rule": "穿插或最后一次性核对，不打断前面硬事实的核对节奏"
+    }
+  },
+  "hooks": [
+    {
+      "id": "A01",
+      "tier": "A",
+      "category": "六亲",
+      "prompt": "你有X个兄弟姐妹，排行第X",
+      "evidence": {"file": "liuqin.json", "basis": "比劫多寡+月柱比劫+劫财透干"},
+      "verification": "问父母",
+      "confidence_hint": "medium"
+    },
+    {
+      "id": "A02",
+      "tier": "A",
+      "category": "六亲",
+      "prompt": "家里你爸还是你妈说了算（谁强势）",
+      "evidence": {"file": "liuqin.json", "basis": "偏财父/正印母，谁透干得令得势即谁当家"},
+      "verification": "问父母",
+      "confidence_hint": "high"
+    },
+    {
+      "id": "A03",
+      "tier": "A",
+      "category": "财运",
+      "prompt": "家里条件一般偏X，小时候不宽裕/还不错",
+      "evidence": {"file": "caiyun.json", "basis": "财星旺衰+月令+身强身弱"},
+      "verification": "问父母",
+      "confidence_hint": "medium"
+    },
+    {
+      "id": "A04",
+      "tier": "A",
+      "category": "六亲",
+      "prompt": "你爸/你妈身体有哪块偏弱（部位/慢性病倾向）",
+      "evidence": {"file": "liuqin.json", "basis": "偏财/印星受制或入墓；file=jiankang.json 脏腑对应"},
+      "verification": "问父母",
+      "confidence_hint": "low"
+    },
+    {
+      "id": "A05",
+      "tier": "A",
+      "category": "事业",
+      "prompt": "你从小跟着搬过家/常往外跑，离乡是早晚的事",
+      "evidence": {"file": "shensha.json", "basis": "驿马；file=mangpai_duanyu.json 禄制财做功走动多"},
+      "verification": "问父母",
+      "confidence_hint": "medium"
+    },
+    {
+      "id": "A06",
+      "tier": "A",
+      "category": "健康",
+      "prompt": "你身上有疤/破过相",
+      "evidence": {"file": "jiankang.json", "basis": "刑多终有伤残、伤官制伏太过防伤残等"},
+      "verification": "照镜子/自看",
+      "confidence_hint": "medium"
+    },
+    {
+      "id": "A07",
+      "tier": "A",
+      "category": "健康",
+      "prompt": "你视力偏弱/近视",
+      "evidence": {"file": "jiankang.json", "basis": "水太弱或死绝→近视、火遭水克→眼目昏暗"},
+      "verification": "照镜子/体检",
+      "confidence_hint": "medium"
+    },
+    {
+      "id": "A08",
+      "tier": "A",
+      "category": "学业",
+      "prompt": "你学历到X档（本科/大专/高中）",
+      "evidence": {"file": "shishen.json", "basis": "印星有力+伤食秀气→学历高；印被制伤官旺→学历不高"},
+      "verification": "对方自报",
+      "confidence_hint": "medium"
+    },
+    {
+      "id": "B01",
+      "tier": "B",
+      "category": "学业",
+      "prompt": "X年你考了场关键试（中考/高考），结果X",
+      "evidence": {"file": "liunian.json", "basis": "印/伤食岁运喜忌，落到具体考试年"},
+      "verification": "回忆",
+      "confidence_hint": "medium"
+    },
+    {
+      "id": "B02",
+      "tier": "B",
+      "category": "学业",
+      "prompt": "你成绩某几年好某几年差，起伏明显",
+      "evidence": {"file": "liunian.json", "basis": "印星岁运吉凶、伤官见官岁运"},
+      "verification": "回忆",
+      "confidence_hint": "low"
+    },
+    {
+      "id": "B03",
+      "tier": "B",
+      "category": "事业",
+      "prompt": "X年你家搬过家/你转过学",
+      "evidence": {"file": "shensha.json", "basis": "驿马逢岁运引动；file=liunian.json 岁运规则"},
+      "verification": "回忆",
+      "confidence_hint": "medium"
+    },
+    {
+      "id": "B04",
+      "tier": "B",
+      "category": "财运",
+      "prompt": "X年家里经济出过事/破过一笔财",
+      "evidence": {"file": "caiyun.json", "basis": "财星被冲克岁运、劫财夺财岁运"},
+      "verification": "回忆",
+      "confidence_hint": "medium"
+    },
+    {
+      "id": "B05",
+      "tier": "B",
+      "category": "健康",
+      "prompt": "X年你伤过/病过/住过院",
+      "evidence": {"file": "jiankang.json", "basis": "刑冲岁运+五行死绝病症"},
+      "verification": "回忆",
+      "confidence_hint": "medium"
+    },
+    {
+      "id": "B06",
+      "tier": "B",
+      "category": "六亲",
+      "prompt": "X年你父母那边出过事（健康/工作/分开）",
+      "evidence": {"file": "liuqin.json", "basis": "印/偏财受制岁运"},
+      "verification": "回忆",
+      "confidence_hint": "low"
+    },
+    {
+      "id": "B07",
+      "tier": "B",
+      "category": "六亲",
+      "prompt": "你小时候有过惊险（落水/车祸/大病）",
+      "evidence": {"file": "shensha.json", "basis": "羊刃、劫财岁运；file=liunian.json 伏吟反吟"},
+      "verification": "回忆",
+      "confidence_hint": "low"
+    },
+    {
+      "id": "C01",
+      "tier": "C",
+      "category": "岁运",
+      "prompt": "你X年换大运，运势进入下一段（X岁起）",
+      "evidence": {"file": "liunian.json", "basis": "大运起运与换运由排盘精确计算，属可验日历事实"},
+      "verification": "未来日历核对",
+      "confidence_hint": "high"
+    },
+    {
+      "id": "C02",
+      "tier": "C",
+      "category": "婚姻",
+      "prompt": "你大约X岁（±2年）结婚，机会年X/X",
+      "evidence": {"file": "hunyin.json", "basis": "男命财星+日支妻宫被合冲岁运；file=mangpai_duanyu.json 婚姻应期技巧"},
+      "verification": "未来应期",
+      "confidence_hint": "medium"
+    },
+    {
+      "id": "C03",
+      "tier": "C",
+      "category": "子女",
+      "prompt": "你头胎X的概率大",
+      "evidence": {"file": "mangpai_duanyu.json", "basis": "男命以杀为儿官为女，子息看时柱及合冲时柱岁运"},
+      "verification": "未来应期",
+      "confidence_hint": "low"
+    },
+    {
+      "id": "C04",
+      "tier": "C",
+      "category": "财运",
+      "prompt": "你X年起财运转X（发/破），关键年X",
+      "evidence": {"file": "caiyun.json", "basis": "财库冲开岁运；file=mangpai_duanyu.json 坐下财库喜刑冲"},
+      "verification": "未来应期",
+      "confidence_hint": "medium"
+    },
+    {
+      "id": "C05",
+      "tier": "C",
+      "category": "事业",
+      "prompt": "你X年离家外出（升学/工作/迁徙）",
+      "evidence": {"file": "shensha.json", "basis": "驿马逢岁运引动；file=liunian.json 应期口诀"},
+      "verification": "未来应期",
+      "confidence_hint": "medium"
+    },
+    {
+      "id": "C06",
+      "tier": "C",
+      "category": "健康",
+      "prompt": "你X年注意X部位健康（应期提示）",
+      "evidence": {"file": "jiankang.json", "basis": "五行死绝病症+岁运刑冲，只做提醒不作诊断"},
+      "verification": "未来应期",
+      "confidence_hint": "low"
+    },
+    {
+      "id": "D01",
+      "tier": "D",
+      "category": "性格",
+      "prompt": "你表面看着老实，心里门清，大事上心里有数",
+      "evidence": {"file": "xingge_zhiye.json", "basis": "戊土日主外憨内精明"},
+      "verification": "自评",
+      "confidence_hint": "medium"
+    },
+    {
+      "id": "D02",
+      "tier": "D",
+      "category": "性格",
+      "prompt": "你认准的事别人劝不动，有点拧",
+      "evidence": {"file": "shishen.json", "basis": "劫财心性、比肩争强"},
+      "verification": "自评",
+      "confidence_hint": "medium"
+    },
+    {
+      "id": "D03",
+      "tier": "D",
+      "category": "性格",
+      "prompt": "你钱上大手大脚，对朋友仗义，存不住钱",
+      "evidence": {"file": "shishen.json", "basis": "劫财透干；file=caiyun.json 身弱财旺合财难存"},
+      "verification": "自评",
+      "confidence_hint": "medium"
+    },
+    {
+      "id": "D04",
+      "tier": "D",
+      "category": "性格",
+      "prompt": "你吃软不吃硬，特别要面子，服软不服硬",
+      "evidence": {"file": "xingge_zhiye.json", "basis": "十神心性组合（印护面/伤官不吃亏）"},
+      "verification": "自评",
+      "confidence_hint": "medium"
+    },
+    {
+      "id": "D05",
+      "tier": "D",
+      "category": "性格",
+      "prompt": "你心事一般不往外说，自己扛",
+      "evidence": {"file": "shishen.json", "basis": "财星坐支/正印内敛心性"},
+      "verification": "自评",
+      "confidence_hint": "low"
+    }
+  ],
+  "common_questions": [
+    {"q": "什么时候结婚", "answer_path": "C02 婚龄应期 + hunyin.json 男命婚姻断语", "tier": "C"},
+    {"q": "娶/嫁什么样的人", "answer_path": "日支坐支+财/官星方位 + mangpai_duanyu.json 十神组合婚姻", "tier": "B"},
+    {"q": "学业/考试运势", "answer_path": "B01/B02 + shishen.json 印伤心性", "tier": "B"},
+    {"q": "工作/事业方向", "answer_path": "xingge_zhiye.json + guanyun.json 官运断语", "tier": "B"},
+    {"q": "适合创业还是上班", "answer_path": "mangpai_duanyu.json 做功方式（内食神格做企业/伤制官技术）", "tier": "B"},
+    {"q": "财运/何时有钱", "answer_path": "caiyun.json + C04 财库冲开应期", "tier": "C"},
+    {"q": "买房/置业时机", "answer_path": "caiyun.json 财库喜刑冲 + shensha.json 驿马方位", "tier": "C"},
+    {"q": "健康注意什么", "answer_path": "jiankang.json 五行死绝病症 + A04/A06/A07", "tier": "A"},
+    {"q": "父母健康/寿命", "answer_path": "liuqin.json 印/偏财受制 + A04", "tier": "A"},
+    {"q": "子女运势/头胎", "answer_path": "C03 + mangpai_duanyu.json 子息应期", "tier": "C"},
+    {"q": "今年/明年运势", "answer_path": "liunian.json 流年合冲吉凶", "tier": "C"},
+    {"q": "大运何时换/换运影响", "answer_path": "C01 + liunian.json 岁运并临/伏吟反吟", "tier": "C"},
+    {"q": "改名/风水是否必要", "answer_path": "若无知识库依据则标注依据缺失，confidence=missing，不空许改善", "tier": "D"},
+    {"q": "适合城市/方位", "answer_path": "用神五行方位 + taiyuan_minggong.json 十二宫断语", "tier": "B"},
+    {"q": "与某人合不合", "answer_path": "nayin.json 纳音合婚 + hunyin.json 合婚5原则", "tier": "B"}
+  ]
+}

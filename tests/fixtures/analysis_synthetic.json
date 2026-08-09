@@ -1,0 +1,250 @@
+{
+  "schema_version": "2.0.0",
+  "method": "ziping",
+  "subject": {
+    "name": "测试命主（男·2000-01-15 辰时·上海）",
+    "sex": "男",
+    "current_age": 26
+  },
+  "summary": {
+    "overall": "（测试用合成命例，非真实个人）此命例仅用于生成器回归测试。",
+    "method": "ziping",
+    "confidence": "medium",
+    "evidence": [
+      {
+        "type": "rule",
+        "ref": "knowledge/wangshuai.json#example"
+      }
+    ]
+  },
+  "structural_facts": {
+    "day_strength": {
+      "value": "身弱",
+      "text": "身弱",
+      "method": "ziping",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "type": "rule",
+          "ref": "knowledge/wangshuai.json#example"
+        }
+      ]
+    },
+    "weak_elements": [
+      {
+        "element": "火",
+        "text": "火弱",
+        "method": "ziping",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "type": "rule",
+            "ref": "knowledge/wuxing.json#example"
+          }
+        ]
+      }
+    ],
+    "excessive_elements": [
+      {
+        "element": "水",
+        "text": "水旺",
+        "method": "ziping",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "type": "rule",
+            "ref": "knowledge/wuxing.json#example"
+          }
+        ]
+      }
+    ]
+  },
+  "sections": {
+    "appearance": [
+      {
+        "text": "（合成）appearance 测试断语。",
+        "method": "ziping",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "type": "rule",
+            "ref": "knowledge/geju.json#example"
+          }
+        ]
+      }
+    ],
+    "family": [
+      {
+        "text": "（合成）family 测试断语。",
+        "method": "ziping",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "type": "rule",
+            "ref": "knowledge/geju.json#example"
+          }
+        ]
+      }
+    ],
+    "personality": [
+      {
+        "text": "（合成）personality 测试断语。",
+        "method": "ziping",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "type": "rule",
+            "ref": "knowledge/geju.json#example"
+          }
+        ]
+      }
+    ],
+    "career": [
+      {
+        "text": "（合成）career 测试断语。",
+        "method": "ziping",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "type": "rule",
+            "ref": "knowledge/geju.json#example"
+          }
+        ]
+      }
+    ],
+    "wealth": [
+      {
+        "text": "（合成）wealth 测试断语。",
+        "method": "ziping",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "type": "rule",
+            "ref": "knowledge/geju.json#example"
+          }
+        ]
+      }
+    ],
+    "marriage": [
+      {
+        "text": "（合成）marriage 测试断语。",
+        "method": "ziping",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "type": "rule",
+            "ref": "knowledge/geju.json#example"
+          }
+        ]
+      }
+    ],
+    "health": [
+      {
+        "text": "（合成）health 测试断语。",
+        "method": "ziping",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "type": "rule",
+            "ref": "knowledge/geju.json#example"
+          }
+        ]
+      }
+    ],
+    "relatives": [
+      {
+        "text": "（合成）relatives 测试断语。",
+        "method": "ziping",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "type": "rule",
+            "ref": "knowledge/geju.json#example"
+          }
+        ]
+      }
+    ],
+    "dayun": [
+      {
+        "text": "（合成）dayun 测试断语。",
+        "method": "ziping",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "type": "rule",
+            "ref": "knowledge/geju.json#example"
+          }
+        ]
+      }
+    ],
+    "annual": [
+      {
+        "text": "（合成）annual 测试断语。",
+        "method": "ziping",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "type": "rule",
+            "ref": "knowledge/geju.json#example"
+          }
+        ]
+      }
+    ],
+    "advice": [
+      {
+        "text": "（合成）advice 测试断语。",
+        "method": "ziping",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "type": "rule",
+            "ref": "knowledge/geju.json#example"
+          }
+        ]
+      }
+    ]
+  },
+  "verification": [
+    {
+      "claim": "不是独生，有兄弟姐妹",
+      "tier": "A",
+      "method": "ziping",
+      "feedback_status": "reported_match",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "type": "rule",
+          "ref": "knowledge/liuqin.json#example"
+        }
+      ]
+    }
+  ],
+  "life_stages": [
+    {
+      "stage_id": "S01",
+      "verdict": "（合成）幼年家庭环境平稳。",
+      "method": "ziping",
+      "confidence": "low",
+      "evidence": [
+        {
+          "type": "rule",
+          "ref": "knowledge/life_stages.json#example"
+        }
+      ]
+    }
+  ],
+  "annual_notes": [
+    {
+      "year": 2027,
+      "text": "（合成）学业顺利。",
+      "method": "ziping",
+      "confidence": "low",
+      "evidence": [
+        {
+          "type": "rule",
+          "ref": "knowledge/liunian.json#example"
+        }
+      ]
+    }
+  ]
+}

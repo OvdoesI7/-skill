@@ -1,0 +1,50 @@
+{
+  "schema_version": "2.1.0",
+  "method": "ziping",
+  "subject": {"name": "测试命主", "sex": "男", "current_age": 36},
+  "summary": {
+    "overall": "此样例用于验证完整批命网页的数据承载能力。命局结论按子平路径分别列出格局、旺衰与岁运依据，不把图表分数解释为人生好坏。",
+    "method": "ziping",
+    "pattern": "月令巳火，格局需结合透干与护卫进一步复核",
+    "strength": "身旺",
+    "favorable": ["木", "火"],
+    "unfavorable": ["金"],
+    "confidence": "medium",
+    "evidence": [
+      {"type": "rule", "ref": "knowledge/geju.json#geju_panduan_yiju"},
+      {"type": "chart_relation", "ref": "庚日生巳月，年月日时四柱关系"}
+    ]
+  },
+  "structural_facts": {
+    "day_strength": {
+      "value": "身旺", "method": "ziping", "confidence": "medium",
+      "evidence": [{"type": "rule", "ref": "knowledge/wangshuai.json#shenwang_panduan"}]
+    },
+    "weak_elements": [],
+    "excessive_elements": []
+  },
+  "sections": {
+    "appearance": [{"title": "外在气质", "text": "外在气质偏利落，做事讲效率；具体体貌仍需本人核对。", "why": "日主庚金，外在表达通常偏直接，仍需结合全局旺衰复核。", "age_windows": [], "method": "ziping", "confidence": "low", "evidence": [{"type": "rule", "ref": "knowledge/xingge_zhiye.json#xingge"}]}],
+    "family": [{"text": "家庭与成长判断以年月柱和父母星为中心，样例暂只展示证据化表达。", "method": "ziping", "confidence": "low", "evidence": [{"type": "rule", "ref": "knowledge/liuqin.json#fumu_panduan"}]}],
+    "personality": [{"title": "主见与竞争意识", "text": "比劫透出，主见与竞争意识较明显，遇事倾向自己判断。", "why": "月干辛为劫财，属于与日主同类而阴阳不同的十神。", "age_windows": [], "method": "ziping", "confidence": "medium", "evidence": [{"type": "chart_relation", "ref": "月干辛为劫财"}, {"type": "rule", "ref": "knowledge/shishen.json#shishen_xinxi"}]}],
+    "career": [{"title": "事业判断主线", "text": "事业分析应同时看官杀、印星和食伤的岁运引动，不以单一行业标签定论。", "why": "官杀对应权责，印星对应资质与支持，食伤对应表达与产出，必须合看。", "age_windows": [{"ages": "27-47岁", "years": "2017-2037年", "reason": "甲申、乙酉两步大运连续影响事业结构。"}], "method": "ziping", "confidence": "medium", "evidence": [{"type": "rule", "ref": "knowledge/guanyun.json#guanyun_duanyu"}]}],
+    "wealth": [{"title": "财富结构", "text": "财富重点看财星、食伤生财与比劫分财的组合，具体年份列入流年章节。", "why": "原局既有财星藏支，也有比劫透出，取得与分配需要同时判断。", "age_windows": [{"ages": "37-47岁", "years": "2027-2037年", "reason": "乙酉运透出财星，财富事务活跃度增加。"}], "method": "ziping", "confidence": "medium", "evidence": [{"type": "rule", "ref": "knowledge/caiyun.json#caiyun_duanyu"}]}, {"title": "格局护卫视角", "text": "真宗子平侧重检查月令当令物是否透出并得到护卫，不以单一财星数量定财富层次。", "why": "格与局需要分判，财富判断要看局的体用是否成立。", "age_windows": [], "method": "zhenzong", "confidence": "low", "evidence": [{"type": "rule", "ref": "knowledge/zhenzong_ziping.json#ge_yu_ju_zhi_bie"}]}, {"title": "财库读象", "text": "盲派会另看财库是否在主位、是否被岁运冲合而做功。", "why": "墓库在盲派中表示收藏、控制与得到，需结合宾主和体用。", "age_windows": [], "method": "mangpai", "confidence": "low", "evidence": [{"type": "rule", "ref": "knowledge/mangpai_duanyu.json#muku_gaoji_yunyong"}]}],
+    "marriage": [{"title": "婚姻判断主线", "text": "男命以财星和日支夫妻宫共同分析，关系年份以夫妻宫被岁运引动为重点。", "why": "财星代表配偶星，日支代表夫妻宫，星宫必须合看。", "age_windows": [{"ages": "27-37岁", "years": "2017-2027年", "reason": "夫妻宫及配偶星在相应岁运中需要重点核对。"}], "method": "ziping", "confidence": "medium", "evidence": [{"type": "rule", "ref": "knowledge/hunyin.json#nanming_liqi"}]}],
+    "health": [{"title": "筋骨与作息管理", "text": "传统五行关系下，中年阶段可把筋骨劳损与作息管理作为关注主题；这不是疾病判断。", "why": "庚金日主在传统干支类象中对应筋，岁运冲刑日时柱时健康议题活跃度会提高。", "focus": ["筋骨", "劳损", "作息"], "mechanism": "传统命理中的十干身体类象与岁运冲刑引动，仅作文化提示。", "age_windows": [{"ages": "36-45岁", "years": "2026-2035年", "reason": "进入中年阶段，若流年再次冲刑日时柱则重点留意。"}], "method": "ziping", "confidence": "low", "evidence": [{"type": "rule", "ref": "knowledge/jiankang.json#jibing_duanyu"}, {"type": "chart_relation", "ref": "庚日主与日时柱岁运关系"}], "citations": [{"source": "knowledge/语料_四柱预测讲义.txt", "locator": "十干配身体", "quote": "十干配身体：甲为头、乙为肩、丙为额、丁齿舌、戊己鼻面、庚为筋、辛为胸、壬为胫。", "source_type": "modern_text"}]}],
+    "relatives": [{"text": "六亲以宫位为本、星神为用，父母、配偶与子女分别列证据核对。", "method": "ziping", "confidence": "medium", "evidence": [{"type": "rule", "ref": "knowledge/liuqin.json#liuqin_gongwei"}]}],
+    "dayun": [{"text": "7岁左右起顺运，各步大运起止时间以排盘脚本输出为准。", "method": "ziping", "confidence": "high", "evidence": [{"type": "chart_relation", "ref": "chart.py#dayun"}]}],
+    "annual": [{"text": "流年先看与原局及当前大运的冲合刑害，再结合财官印食伤定位事件领域。", "method": "ziping", "confidence": "medium", "evidence": [{"type": "rule", "ref": "knowledge/liunian.json#liunian_fenxi_buzhou"}]}],
+    "advice": [{"text": "重大健康、法律和财务决定应以现实专业意见为准，命理结论只作文化参考。", "method": "ziping", "confidence": "high", "evidence": [{"type": "community_summary", "ref": "knowledge/protocol.json#output_contract"}] }]
+  },
+  "verification": [
+    {"claim": "主见较强，做决定后不容易被劝动。", "tier": "D", "method": "ziping", "feedback_status": "unresolved", "feedback_after_prediction": null, "confidence": "medium", "evidence": [{"type": "rule", "ref": "knowledge/shishen.json#shishen_xinxi"}]},
+    {"claim": "学习或工作阶段有一次明显环境变化。", "tier": "B", "method": "ziping", "feedback_status": "unresolved", "feedback_after_prediction": null, "confidence": "low", "evidence": [{"type": "rule", "ref": "knowledge/liunian.json#liunian_jiti_yingshi"}]}
+  ],
+  "life_stages": [
+    {"stage_id": "S03", "verdict": "升学阶段重点核对考试结果与离家变化。", "method": "ziping", "confidence": "low", "evidence": [{"type": "rule", "ref": "knowledge/life_stages.json#S03"}], "events": []},
+    {"stage_id": "S05", "verdict": "立业成家阶段重点看事业定型、婚姻与置业年份。", "method": "ziping", "confidence": "medium", "evidence": [{"type": "rule", "ref": "knowledge/life_stages.json#S05"}], "events": []}
+  ],
+  "annual_notes": [
+    {"year": 2026, "text": "该年仅作规则引动样例，实际事件需结合用户反馈核对。", "method": "ziping", "confidence": "low", "evidence": [{"type": "rule", "ref": "knowledge/liunian.json#liunian_hexing_zongze"}]}
+  ]
+}

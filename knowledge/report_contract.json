@@ -1,0 +1,41 @@
+{
+  "name": "完整批命网页报告契约",
+  "schema_version": "2.1.0",
+  "compatible_versions": ["2.0.0", "2.1.0"],
+  "required_sections": [
+    "appearance", "family", "personality", "career", "wealth", "marriage",
+    "health", "relatives", "dayun", "annual", "advice"
+  ],
+  "section_labels": {
+    "appearance": "外貌与气质", "family": "家庭与成长", "personality": "性格习惯",
+    "career": "事业发展", "wealth": "财富分析", "marriage": "婚姻感情",
+    "health": "健康注意", "relatives": "六亲关系", "dayun": "大运详批",
+    "annual": "流年详批", "advice": "趋吉避凶"
+  },
+  "dimension_weights": {
+    "wealth": 0.30, "career": 0.25, "relationship": 0.20, "health": 0.25
+  },
+  "optional_claim_fields": ["title", "why", "age_windows", "focus", "mechanism", "citations"],
+  "method_labels": {
+    "ziping": "子平格局", "zhenzong": "真宗子平", "mangpai": "盲派读象"
+  },
+  "citation": {
+    "max_per_claim": 3,
+    "max_quote_chars": 120,
+    "allowed_suffixes": [".json", ".txt", ".md"],
+    "allowed_source_types": ["classical_text", "modern_text", "community_summary"]
+  },
+  "medical_language_blacklist": [
+    "治愈", "无需就医", "无需检查", "必须检查", "患癌", "确诊", "停药", "减药"
+  ],
+  "rules": [
+    "subject.sex 必须与排盘 sex 一致。",
+    "每项结论必须携带 method、confidence 和 evidence。",
+    "evidence 为空时 confidence 必须为 missing。",
+    "任何章节使用 focus 或 age_windows 时 evidence 必须非空。",
+    "健康 mechanism 只允许传统命理文化机制表述，命中医学越界词时拒绝生成。",
+    "AI 可以提交有证据的定性 structural_facts，但不能提交四维分或综合分。",
+    "四维分全部由规则引擎计算，同一规则ID、领域和命中对象每年最多计一次。",
+    "综合值只表示传统命理领域关系活跃度，不是收益、成功或疾病概率。"
+  ]
+}

@@ -47,6 +47,21 @@ class ChartTests(unittest.TestCase):
         self.assertAlmostEqual(60, east_minutes - central_minutes, places=6)
         self.assertEqual(timedelta(minutes=60), east - central)
 
+    def test_boundary_policy_uses_civil_terms_and_warns_on_clock_split(self):
+        # Kashgar-style longitude: civil birth is after lichun, while the
+        # apparent solar clock is earlier. Year/month remain civil-time based.
+        civil = chart.term_time(2024, "立春") + timedelta(minutes=30)
+        value = chart.chart(civil, longitude=75)
+        without_longitude = chart.chart(civil)
+        self.assertEqual("civil-time", value["policy"]["year_month_boundary_time_basis"])
+        self.assertEqual("true-solar-time", value["policy"]["day_hour_time_basis"])
+        self.assertEqual("甲辰", value["year"])
+        self.assertEqual("丙寅", value["month"])
+        self.assertEqual((without_longitude["year"], without_longitude["month"]),
+                         (value["year"], value["month"]))
+        self.assertTrue(any("真太阳时校正使出生时刻跨越立春边界" in warning
+                            for warning in value["warnings"]))
+
     def test_dayun_direction_and_pillars(self):
         dt = datetime(1990, 5, 15, 14, 30)
         male = chart.chart(dt, sex="男")["dayun"]
